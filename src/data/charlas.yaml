@@ -1,9 +1,10 @@
 # Charlas ACHIRP. Generado el 30-dic-2026 desde la lista de YouTube y el sitio anterior (charlas.js).
 # Campos editoriales (titulo, expositores, temas, resumen, bio, enlaces) se editan a mano; la sincronización no los toca.
 # "pendiente" lista los datos que faltan confirmar.
+# Completado el 30-dic-2026 con correos de Gmail (anuncios ACHIRP y Eventbrite); la fuente de cada dato está en "fuente".
 
-- slug: 2026-12-analisis-de-trayectorias-maritimas
-  youtube_id: XLSNAz0wRgg
+- slug: "2026-12-analisis-de-trayectorias-maritimas"
+  youtube_id: "XLSNAz0wRgg"
   titulo: "Análisis de trayectorias marítimas para clasificación y detección de anomalías"
   fecha: "2026-12-17"
   duracion: "1:06:05"
@@ -12,34 +13,38 @@
       grado: "Dr."
       institucion: "Universidad Carlos III de Madrid"
       foto: null
-  temas: [series-de-tiempo, deteccion-de-anomalias]
+  temas:
+    - "series-de-tiempo"
+    - "deteccion-de-anomalias"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "descripción del video"
-  pendiente: ["resumen"]
-
-- slug: 2026-08-modelado-y-prediccion-de
-  youtube_id: LTieWbCFe8Q
+  pendiente:
+    - "resumen"
+- slug: "2026-07-modelado-y-prediccion-de"
+  youtube_id: "LTieWbCFe8Q"
   titulo: "Modelado y Predicción de la Contaminación Atmosférica en Ciudades Chilenas"
-  fecha: "2026-08"
+  fecha: "2026-07-01 17:00"
   duracion: "49:49"
   expositores:
     - nombre: "Carolina Marchant"
       grado: "Dra."
       institucion: "Universidad Católica del Maule"
       foto: null
-  temas: [medio-ambiente, series-de-tiempo]
+  temas:
+    - "medio-ambiente"
+    - "series-de-tiempo"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["fecha exacta de la charla (aproximada por el orden de la lista)", "resumen"]
-
-- slug: 2026-05-inteligencia-artificial-para-series
-  youtube_id: AICjR1s4aok
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: confirmación de inscripción de Eventbrite (30-jun-2026)"
+  pendiente:
+    - "resumen"
+- slug: "2026-05-inteligencia-artificial-para-series"
+  youtube_id: "AICjR1s4aok"
   titulo: "Inteligencia Artificial para Series de Tiempo en Salud"
   fecha: "2026-05-27 17:00"
   duracion: "49:08"
@@ -48,16 +53,18 @@
       grado: null
       institucion: "Universidad de Talca"
       foto: null
-  temas: [salud, series-de-tiempo]
+  temas:
+    - "salud"
+    - "series-de-tiempo"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "descripción del video"
-  pendiente: ["resumen"]
-
-- slug: 2026-04-pinn-ing-the-balloon-caracterizacion
-  youtube_id: WCr_VSIHl7A
+  pendiente:
+    - "resumen"
+- slug: "2026-04-pinn-ing-the-balloon-caracterizacion"
+  youtube_id: "WCr_VSIHl7A"
   titulo: "PINN-ing the Balloon: Caracterización de respuesta hemodinámica usando NNs Informadas por la Física"
   fecha: "2026-04-29 17:00"
   duracion: "1:00:29"
@@ -66,17 +73,19 @@
       grado: "Dr."
       institucion: "Universidad de Valparaíso"
       foto: null
-  temas: [salud, aprendizaje-profundo]
+  temas:
+    - "salud"
+    - "aprendizaje-profundo"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "descripción del video"
-  pendiente: ["resumen"]
-
-- slug: 2026-03-interpretando-la-ia-en
-  youtube_id: B-j0NoptrZI
-  titulo: "Interpretando la IA en Radiología"
+  pendiente:
+    - "resumen"
+- slug: "2026-03-interpretando-la-ia-en"
+  youtube_id: "B-j0NoptrZI"
+  titulo: "Interpretando la IA en radiología: caracterización de biomarcadores en neuroimágenes por resonancia magnética"
   fecha: "2026-03-25 17:00"
   duracion: "1:05:47"
   expositores:
@@ -88,88 +97,93 @@
       grado: null
       institucion: null
       foto: null
-  temas: [imagenes-medicas, xai]
-  resumen: ""
+  temas:
+    - "imagenes-medicas"
+    - "xai"
+  resumen: "Uso de IA interpretable para identificar biomarcadores críticos en imágenes de resonancia magnética, analizando el deterioro en esclerosis múltiple, alteraciones en psicosis e infiltración en gliomas, para una interpretación biológica de estos cambios."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["institución de Pamela Franco", "institución de Cristian Montalba", "resumen"]
-
-- slug: 2025-11-reconocimiento-de-documentos-historicos
-  youtube_id: GSrhfws5Vdc
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: anuncio a clei-difusion (20-mar-2026)"
+  pendiente:
+    - "institución de Pamela Franco"
+    - "institución de Cristian Montalba"
+- slug: "2025-11-reconocimiento-de-documentos-historicos"
+  youtube_id: "GSrhfws5Vdc"
   titulo: "Reconocimiento de documentos históricos escritos a mano"
   fecha: "2025-11-26 17:00"
   duracion: "51:22"
   expositores:
     - nombre: "Alicia Fornés"
       grado: "Dra."
-      institucion: null
+      institucion: "Universitat Autònoma de Barcelona y Computer Vision Center"
       foto: null
-  temas: [vision-por-computador]
-  resumen: ""
-  bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "miniatura del video"
-  pendiente: ["institución de Alicia Fornés", "resumen"]
-
-- slug: 2025-10-como-logramos-aprender-desde
-  youtube_id: g-hsbZh1oFc
+  temas:
+    - "vision-por-computador"
+  resumen: "A pesar de décadas de investigación, el reconocimiento de documentos históricos manuscritos sigue siendo un problema abierto. Las técnicas actuales se basan en aprendizaje profundo, que necesita muchos datos etiquetados, algo escaso en manuscritos históricos, partituras manuscritas, manuscritos cifrados o escrituras poco frecuentes. La charla se centra en métodos para trabajar con pocos datos etiquetados: aprendizaje de pocos ejemplos (few-shot learning), generación de datos sintéticos y aprendizaje auto-supervisado."
+  bio: "Profesora Asociada en Ciencias de la Computación en la Universitat Autònoma de Barcelona e investigadora del Computer Vision Center. Premio a la mejor tesis doctoral 2009-2010 de AERFAI-IAPR e IAPR/ICDAR Young Investigator Award 2017."
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "miniatura del video; Gmail: anuncio a la lista ACHIRP (19-nov-2025)"
+  pendiente: []
+- slug: "2025-10-como-logramos-aprender-desde"
+  youtube_id: "g-hsbZh1oFc"
   titulo: "¿Cómo logramos aprender desde los datos?: Mezcla perfecta entre Ciencia de Datos y la IA Explicable"
-  fecha: "2025-10"
+  fecha: "2025-10-29 17:00"
   duracion: "53:53"
   expositores:
     - nombre: "Xaviera López-Cortés"
       grado: "Dra."
-      institucion: null
+      institucion: "Universidad Católica del Maule"
       foto: null
-  temas: [xai, ciencia-de-datos]
-  resumen: ""
+  temas:
+    - "xai"
+    - "ciencia-de-datos"
+  resumen: "Cómo integrar ciencia de datos e IA explicable para identificar patrones, implementar modelos predictivos y comprender mejor las variables más influyentes, con ejemplos prácticos en biomedicina y énfasis en la identificación de resistencia a antibióticos."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "miniatura del video"
-  pendiente: ["fecha exacta de la charla (aproximada por el orden de la lista)", "institución de Xaviera López-Cortés", "resumen"]
-
-- slug: 2025-09-la-ia-sabe-lo
-  youtube_id: XUEIkkQou1A
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "miniatura del video; Gmail: anuncio a la lista ACHIRP (26-sep-2025)"
+  pendiente: []
+- slug: "2025-09-la-ia-sabe-lo"
+  youtube_id: "XUEIkkQou1A"
   titulo: "La IA sabe lo que hiciste el verano pasado: Aplicaciones en Forense Digital"
   fecha: "2025-09-24 17:00"
   duracion: "55:42"
   expositores:
     - nombre: "Aurea Soriano-Vargas"
       grado: "Dra."
-      institucion: null
+      institucion: "UTEC, Perú"
       foto: null
-  temas: [vision-por-computador]
-  resumen: ""
+  temas:
+    - "vision-por-computador"
+  resumen: "Aplicaciones actuales de la inteligencia artificial en forense digital: reidentificación de personas, análisis visual, verificación de hechos, filtrado de eventos y atribución de autoría."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "miniatura del video"
-  pendiente: ["institución de Aurea Soriano-Vargas", "resumen"]
-
-- slug: 2025-08-disenos-generativos-de-robots
-  youtube_id: rOqdxwTsA6k
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "miniatura del video; Gmail: anuncio a la lista ACHIRP (26-sep-2025)"
+  pendiente: []
+- slug: "2025-08-disenos-generativos-de-robots"
+  youtube_id: "rOqdxwTsA6k"
   titulo: "Diseños Generativos de Robots Eficientes y Diversos mediante Evolución y Motivación Intrínseca"
   fecha: "2025-08-27 17:00"
   duracion: "56:32"
   expositores:
     - nombre: "Simón C. Smith"
       grado: "Dr."
-      institucion: null
+      institucion: "Edinburgh Napier University"
       foto: null
-  temas: [robotica, optimizacion]
-  resumen: ""
+  temas:
+    - "robotica"
+    - "optimizacion"
+  resumen: "Enfoques para el diseño generativo de robots que combinan algoritmos evolutivos y motivación intrínseca para obtener soluciones más diversas, eficientes y adaptativas."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "miniatura del video"
-  pendiente: ["institución de Simón C. Smith", "resumen"]
-
-- slug: 2025-07-hidrocl-modelo-operativo-nacional
-  youtube_id: 4Z8H4ahISjQ
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "miniatura del video; Gmail: boletín ACHIRP (27-ago-2025)"
+  pendiente: []
+- slug: "2025-07-hidrocl-modelo-operativo-nacional"
+  youtube_id: "4Z8H4ahISjQ"
   titulo: "HidroCL: Modelo Operativo Nacional para el Pronóstico de Corto Plazo de Caudales en Chile"
   fecha: "2025-07-30"
   duracion: "52:07"
@@ -178,34 +192,38 @@
       grado: "Dr."
       institucion: "Universidad de Valparaíso"
       foto: null
-  temas: [medio-ambiente, series-de-tiempo]
+  temas:
+    - "medio-ambiente"
+    - "series-de-tiempo"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["fecha exacta de la charla", "resumen"]
-
-- slug: 2025-06-inteligencia-artificial-para-el
-  youtube_id: XrPlQgqmWPQ
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: correos de Eventbrite del 30-jul-2025"
+  pendiente:
+    - "resumen"
+    - "hora de la charla"
+- slug: "2025-06-inteligencia-artificial-para-el"
+  youtube_id: "XrPlQgqmWPQ"
   titulo: "Inteligencia artificial para el bien común"
-  fecha: "2025-06"
+  fecha: "2025-06-25 17:00"
   duracion: "58:01"
   expositores:
     - nombre: "Diego Arenas"
       grado: "PhD"
       institucion: null
       foto: null
-  temas: [ia-y-sociedad]
-  resumen: ""
+  temas:
+    - "ia-y-sociedad"
+  resumen: "Cómo la inteligencia artificial puede usarse para generar impacto social positivo. Con ejemplos reales y una mirada crítica, se abordan los mitos, oportunidades y desafíos de la IA orientada al bien común."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "título del video"
-  pendiente: ["fecha exacta de la charla (aproximada por el orden de la lista)", "institución de Diego Arenas", "resumen"]
-
-- slug: 2025-05-ia-multimodal-y-espacio-temporal
-  youtube_id: CpZRwVGm6Fo
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "título del video; Gmail: boletín ACHIRP (28-jun-2025) y recordatorio de Eventbrite"
+  pendiente:
+    - "institución de Diego Arenas"
+- slug: "2025-05-ia-multimodal-y-espacio-temporal"
+  youtube_id: "CpZRwVGm6Fo"
   titulo: "IA multimodal y espacio-temporal: desde segmentación satelital hasta modelos de tráfico urbano"
   fecha: "2025-05-28"
   duracion: "56:24"
@@ -214,16 +232,18 @@
       grado: "Dr."
       institucion: "Universidad Andrés Bello"
       foto: null
-  temas: [vision-por-computador, series-de-tiempo]
+  temas:
+    - "vision-por-computador"
+    - "series-de-tiempo"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "descripción del video"
-  pendiente: ["resumen"]
-
-- slug: 2025-05-robusto-1-ia-vs-humanos
-  youtube_id: pk0eSrZgSsA
+  pendiente:
+    - "resumen"
+- slug: "2025-05-robusto-1-ia-vs-humanos"
+  youtube_id: "pk0eSrZgSsA"
   titulo: "Robusto-1: IA vs. humanos al volante"
   fecha: "2025-05-07 17:00"
   duracion: "58:57"
@@ -232,16 +252,17 @@
       grado: "PhD"
       institucion: "Artificio"
       foto: null
-  temas: [vision-por-computador]
+  temas:
+    - "vision-por-computador"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "descripción del video"
-  pendiente: ["resumen"]
-
-- slug: 2025-03-ia-para-el-conteo
-  youtube_id: wjBTPzgdRnc
+  pendiente:
+    - "resumen"
+- slug: "2025-03-ia-para-el-conteo"
+  youtube_id: "wjBTPzgdRnc"
   titulo: "IA para el conteo automático de manatíes a partir de sus vocalizaciones"
   fecha: "2025-03-26 17:00"
   duracion: "49:40"
@@ -250,34 +271,37 @@
       grado: null
       institucion: "CeNAT, Costa Rica"
       foto: null
-  temas: [medio-ambiente, audio]
+  temas:
+    - "medio-ambiente"
+    - "audio"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "descripción del video"
-  pendiente: ["resumen"]
-
-- slug: 2024-10-sobre-la-cuantificacion-de
-  youtube_id: cjiCkLx3Yqk
+  pendiente:
+    - "resumen"
+- slug: "2024-10-sobre-la-cuantificacion-de"
+  youtube_id: "cjiCkLx3Yqk"
   titulo: "Sobre la cuantificación de espacios perivasculares"
-  fecha: "2024-10-29"
+  fecha: "2024-10-29 12:00"
   duracion: "50:50"
   expositores:
     - nombre: "José Bernal"
       grado: "Dr."
-      institucion: null
+      institucion: "DZNE, Alemania"
       foto: null
-  temas: [imagenes-medicas]
+  temas:
+    - "imagenes-medicas"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["fecha exacta de la charla", "institución de José Bernal", "resumen"]
-
-- slug: 2024-09-casos-de-ia-en
-  youtube_id: MjsP0a-qxzU
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile y coordinación con el expositor (oct-2024)"
+  pendiente:
+    - "resumen"
+- slug: "2024-09-casos-de-ia-en"
+  youtube_id: "MjsP0a-qxzU"
   titulo: "Casos de IA en automática"
   fecha: "2024-09-26 12:00"
   duracion: "57:06"
@@ -286,16 +310,17 @@
       grado: "Dra."
       institucion: "Universidad Complutense de Madrid"
       foto: null
-  temas: [industria]
+  temas:
+    - "industria"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "descripción del video"
-  pendiente: ["resumen"]
-
-- slug: 2024-08-deteccion-de-anomalias-explicable
-  youtube_id: 986FJUBzoyI
+  pendiente:
+    - "resumen"
+- slug: "2024-08-deteccion-de-anomalias-explicable"
+  youtube_id: "986FJUBzoyI"
   titulo: "Detección de anomalías explicable en series de tiempo"
   fecha: "2024-08-29 12:00"
   duracion: "54:32"
@@ -304,16 +329,19 @@
       grado: "Dra."
       institucion: null
       foto: null
-  temas: [xai, series-de-tiempo, deteccion-de-anomalias]
-  resumen: ""
+  temas:
+    - "xai"
+    - "series-de-tiempo"
+    - "deteccion-de-anomalias"
+  resumen: "Una metodología que combina machine learning y análisis de series temporales para detectar anomalías de forma explicable, aplicada en dominios como la detección de exoplanetas y la telemetría de naves espaciales."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["institución de Sara Cuellar", "resumen"]
-
-- slug: 2024-07-biomarcadores-cuantitativos-por-imagenes
-  youtube_id: L4nhiTChVvg
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile (20-ago-2024)"
+  pendiente:
+    - "institución de Sara Cuellar"
+- slug: "2024-07-biomarcadores-cuantitativos-por-imagenes"
+  youtube_id: "L4nhiTChVvg"
   titulo: "Biomarcadores Cuantitativos por Imágenes: Del laboratorio a la Práctica Clínica"
   fecha: "2024-07-25 12:00"
   duracion: "52:36"
@@ -322,106 +350,113 @@
       grado: "Dr."
       institucion: "Isandex y Universidad de Concepción"
       foto: null
-  temas: [imagenes-medicas]
+  temas:
+    - "imagenes-medicas"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "descripción del video"
-  pendiente: ["resumen"]
-
-- slug: 2024-07-optimizacion-guiada-por-datos
-  youtube_id: A8xVxROZad8
+  pendiente:
+    - "resumen"
+- slug: "2024-07-optimizacion-guiada-por-datos"
+  youtube_id: "A8xVxROZad8"
   titulo: "Optimización Guiada por Datos para Sistemas de Distribución de Agua"
-  fecha: "2024-07-04"
+  fecha: "2024-07-04 12:00"
   duracion: "55:14"
   expositores:
     - nombre: "Jimmy Gutiérrez Bahamondes"
       grado: "Dr."
       institucion: "Universidad de Talca"
       foto: null
-  temas: [optimizacion]
+  temas:
+    - "optimizacion"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["fecha exacta de la charla", "resumen"]
-
-- slug: 2024-05-inteligencia-artificial-al-servicio
-  youtube_id: IbKzQ_3mHQ8
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile (28-jun-2024)"
+  pendiente:
+    - "resumen"
+- slug: "2024-05-inteligencia-artificial-al-servicio"
+  youtube_id: "IbKzQ_3mHQ8"
   titulo: "Inteligencia Artificial al Servicio de los Algoritmos de Optimización"
-  fecha: "2024-05-31"
+  fecha: "2024-05-30 12:00"
   duracion: "56:02"
   expositores:
     - nombre: "Guillermo Cabrera-Guerrero"
       grado: "Dr."
       institucion: "Pontificia Universidad Católica de Valparaíso"
       foto: null
-  temas: [optimizacion]
+  temas:
+    - "optimizacion"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["fecha exacta de la charla", "resumen"]
-
-- slug: 2024-04-inteligencia-artificial-aplicada-a
-  youtube_id: D975ihzYdH8
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: anuncio a spc-l (24-may-2024)"
+  pendiente:
+    - "resumen"
+- slug: "2024-04-inteligencia-artificial-aplicada-a"
+  youtube_id: "D975ihzYdH8"
   titulo: "Inteligencia artificial aplicada a la bioinformática, inmunología y acuicultura"
-  fecha: "2024-04-25"
+  fecha: "2024-04-25 12:00"
   duracion: "53:47"
   expositores:
     - nombre: "Mabel Vidal"
       grado: "Dra."
       institucion: "Universidad San Sebastián"
       foto: null
-  temas: [salud, ciencia-de-datos]
+  temas:
+    - "salud"
+    - "ciencia-de-datos"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["fecha exacta de la charla", "resumen"]
-
-- slug: 2024-03-analitica-textual-impacto-tangible
-  youtube_id: uRIa8ZsjwlY
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile (18-abr-2024)"
+  pendiente:
+    - "resumen"
+- slug: "2024-03-analitica-textual-impacto-tangible"
+  youtube_id: "uRIa8ZsjwlY"
   titulo: "Analítica textual: impacto tangible en aplicaciones del mundo real"
-  fecha: "2024-03-28"
+  fecha: "2024-03-28 12:00"
   duracion: "38:41"
   expositores:
     - nombre: "Carla Vairetti"
       grado: "Dra."
       institucion: "Universidad de los Andes"
       foto: null
-  temas: [nlp]
+  temas:
+    - "nlp"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["fecha exacta de la charla", "resumen"]
-
-- slug: 2023-12-inteligencia-artificial-para-una
-  youtube_id: nZXL8_Ow-bk
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile (18-mar-2024)"
+  pendiente:
+    - "resumen"
+- slug: "2023-11-inteligencia-artificial-para-una"
+  youtube_id: "nZXL8_Ow-bk"
   titulo: "Inteligencia Artificial para una Movilidad Inteligente, Sostenible y Segura"
-  fecha: "2023-12-01"
+  fecha: "2023-11-30 12:00"
   duracion: "1:03:42"
   expositores:
     - nombre: "José María Armingol Moreno"
       grado: "Dr."
       institucion: "Universidad Carlos III de Madrid"
       foto: null
-  temas: [vision-por-computador]
+  temas:
+    - "vision-por-computador"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["fecha exacta de la charla", "resumen"]
-
-- slug: 2023-10-ia-para-la-prediccion
-  youtube_id: un3rP2H6KbU
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile (nov-2023)"
+  pendiente:
+    - "resumen"
+- slug: "2023-10-ia-para-la-prediccion"
+  youtube_id: "un3rP2H6KbU"
   titulo: "IA para la predicción de series de tiempo en procesos industriales"
   fecha: "2023-10-26 12:00"
   duracion: "1:01:31"
@@ -430,66 +465,135 @@
       grado: "Dr."
       institucion: "Universidad de Santiago de Chile"
       foto: null
-  temas: [series-de-tiempo, industria]
+  temas:
+    - "series-de-tiempo"
+    - "industria"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "descripción del video"
-  pendiente: ["resumen"]
-
-- slug: 2023-06-optimizacion-multiobjetivo-guiada-por
-  youtube_id: i_sCbTuRBSM
+  pendiente:
+    - "resumen"
+- youtube_id: null
+  duracion: null
+  temas:
+    - "salud"
+    - "aprendizaje-automatico"
+  resumen: "Las redes de umbral se han usado para representar funciones cerebrales, fenómenos neuronales y redes neuronales artificiales, para modelar memorias (redes de Hopfield), problemas de contagio y redes de regulación génica. La charla presenta técnicas de inteligencia computacional para aprender redes de umbral con características predefinidas (estados estacionarios) o a partir de datos (expresión génica binarizada) para estudiar sistemas biológicos."
+  bio: "Ingeniero civil electricista y magíster por la Universidad de Chile, PhD por Cardiff University. Profesor titular y co-director del Doctorado en Data Science de la Facultad de Ingeniería y Ciencias de la Universidad Adolfo Ibáñez."
+  modalidad: "online"
+  estado: "sin-video"
+  slug: "2023-09-redes-neuronales-para-la"
+  titulo: "Redes neuronales para la regulación de sistemas biológicos"
+  fecha: "2023-09-28 12:00"
+  expositores:
+    - nombre: "Gonzalo A. Ruz"
+      grado: "Dr."
+      institucion: "Universidad Adolfo Ibáñez"
+      foto: null
+  fuente: "Gmail: anuncio a ic-chile (25-sep-2023) y recordatorios de Eventbrite"
+  pendiente:
+    - "confirmar si existe grabación"
+- youtube_id: null
+  duracion: null
+  temas:
+    - "imagenes-medicas"
+    - "vision-por-computador"
+  resumen: ""
+  bio: ""
+  modalidad: "online"
+  estado: "sin-video"
+  slug: "2023-08-pocas-y-enormes-imagenes"
+  titulo: "Pocas y enormes imágenes en patología digital"
+  fecha: "2023-08-31 11:30"
+  expositores:
+    - nombre: "Violeta Chang"
+      grado: "Dra."
+      institucion: "Universidad de Santiago de Chile"
+      foto: null
+  fuente: "Gmail: anuncios ACHIRP (23 y 31-ago-2023) y recordatorios de Eventbrite"
+  pendiente:
+    - "resumen"
+    - "confirmar si existe grabación"
+- youtube_id: null
+  duracion: null
+  temas:
+    - "vision-por-computador"
+    - "robotica"
+  resumen: ""
+  bio: ""
+  modalidad: "online"
+  estado: "sin-video"
+  slug: "2023-08-como-ven-los-robots"
+  titulo: "¿Cómo ven los robots? Visión para robótica y vehículos autónomos"
+  fecha: "2023-08-03 12:00"
+  expositores:
+    - nombre: "Oscar Mendez"
+      grado: "Dr."
+      institucion: "University of Surrey"
+      foto: null
+  fuente: "Gmail: anuncios ACHIRP (25-jul-2023), coordinación con el expositor y recordatorios de Eventbrite"
+  pendiente:
+    - "resumen"
+    - "confirmar si existe grabación"
+- slug: "2023-06-optimizacion-multiobjetivo-guiada-por"
+  youtube_id: "i_sCbTuRBSM"
   titulo: "Optimización multiobjetivo guiada por datos"
-  fecha: "2023-06-29"
+  fecha: "2023-06-29 12:00"
   duracion: "49:50"
-  expositores: []
-  temas: [optimizacion]
+  expositores:
+    - nombre: "Yamisleydi Salgueiro"
+      grado: "Dra."
+      institucion: "Universidad de Talca"
+      foto: null
+  temas:
+    - "optimizacion"
   resumen: ""
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "descripción del video"
-  pendiente: ["fecha exacta de la charla", "expositor", "resumen"]
-
-- slug: 2023-06-estimaciones-de-recursos-mineros
-  youtube_id: MjQdAIDu5Eo
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "descripción del video; Gmail: boletín ACHIRP (7-jun-2023)"
+  pendiente:
+    - "resumen"
+- slug: "2023-06-estimaciones-de-recursos-mineros"
+  youtube_id: "MjQdAIDu5Eo"
   titulo: "Estimaciones de recursos mineros: Mejoras con Machine Learning"
   fecha: "2023-06-01 15:00"
   duracion: "50:53"
   expositores:
     - nombre: "Pedro Campos"
       grado: "Dr."
-      institucion: null
+      institucion: "Universidad del Bío-Bío"
       foto: "/img/expositores/pedro-campos.jpg"
-  temas: [industria]
+  temas:
+    - "industria"
   resumen: "Una excelente oportunidad para explorar cómo el Machine Learning está impulsando mejoras significativas en las estimaciones de recursos mineros."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "sitio actual (charlas.js)"
-  pendiente: ["institución de Pedro Campos"]
-
-- slug: 2023-05-analisis-de-movimiento-en
-  youtube_id: FvMuMLiowos
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "sitio actual (charlas.js); Gmail: anuncio a ic-chile (31-may-2023)"
+  pendiente: []
+- slug: "2023-05-analisis-de-movimiento-en"
+  youtube_id: "FvMuMLiowos"
   titulo: "Análisis de movimiento en video: con y sin aprendizaje profundo"
   fecha: "2023-05-04 12:00"
   duracion: "49:11"
   expositores:
     - nombre: "José Delpiano"
       grado: "Dr."
-      institucion: null
+      institucion: "Universidad de los Andes"
       foto: "/img/expositores/jose-delpiano.jpg"
-  temas: [vision-por-computador]
+  temas:
+    - "vision-por-computador"
   resumen: "En esta charla, el Dr. Delpiano presentará el análisis de movimiento en videos y cómo se utilizan técnicas como el flujo óptico y el seguimiento de múltiples objetos para cuantificar el movimiento aparente. Se presentarán dos estudios que utilizan diferentes métodos de análisis de movimiento, uno con flujo óptico en secuencias de imágenes de microscopía de fluorescencia y otro con seguimiento de objetos en video para estimar la producción en frutales, y se compararán enfoques con y sin aprendizaje profundo."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "sitio actual (charlas.js)"
-  pendiente: ["institución de José Delpiano"]
-
-- slug: 2023-03-busqueda-multiobjetivo-en-inteligencia
-  youtube_id: c2mP7uanDPY
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "sitio actual (charlas.js); Gmail: boletín ACHIRP (27-abr-2023)"
+  pendiente: []
+- slug: "2023-03-busqueda-multiobjetivo-en-inteligencia"
+  youtube_id: "c2mP7uanDPY"
   titulo: "Búsqueda multiobjetivo en inteligencia artificial"
   fecha: "2023-03-31 15:00"
   duracion: "52:00"
@@ -498,15 +602,16 @@
       grado: "Dr."
       institucion: null
       foto: "/img/expositores/carlos-hernandez.jpg"
-  temas: [optimizacion]
+  temas:
+    - "optimizacion"
   resumen: "Descubre cómo optimizar múltiples criterios en problemas del mundo real. Aprende sobre los algoritmos del estado del arte y el trabajo actual y futuro."
   bio: ""
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
-  pendiente: ["institución de Carlos Hernández"]
-
-- slug: 2022-11-calculo-de-complejidad-en
+  pendiente:
+    - "institución de Carlos Hernández"
+- slug: "2022-11-calculo-de-complejidad-en"
   youtube_id: null
   titulo: "Cálculo de complejidad en sistemas biológicos"
   fecha: "2022-11-25 17:00"
@@ -516,70 +621,73 @@
       grado: "Dr."
       institucion: "Universidad de Santiago de Chile"
       foto: "/img/expositores/max-chacon.jpg"
-  temas: [salud, series-de-tiempo]
+  temas:
+    - "salud"
+    - "series-de-tiempo"
   resumen: "En las últimas dos décadas se ha desarrollado una nueva teoría, referente a sistemas biológicos, conocida como la teoría de la perdida de complejidad. La cual postula que los sistemas biológicos complejos, pierden complejidad al enfermarse o envejecer. Nuestro grupo en el Laboratorio de Informática Biomédica de la Universidad de Santiago de Chile, hemos estudiado este principio en diferentes sistemas biológicos, como la autorregulación de flujo sanguíneo cerebral, enfermedades neuro-degenerativas como Parkinson y enfermedad de Alzheimer. En esta presentación mostraremos, varios métodos de cálculo de complejidad, comparando estados patológicos con la sanidad; comprobado el cumplimiento de esta teoría."
   bio: "Academico Departamento de Ingeniería Informática, Universidad de Santiago de Chile"
-  modalidad: online
-  estado: sin-video
+  modalidad: "online"
+  estado: "sin-video"
   fuente: "sitio actual (charlas.js)"
-  pendiente: ["enlace al video, si existe"]
-
-- slug: 2022-10-segmentacion-automatica-de-lesiones
-  youtube_id: MKcRzBC-SfM
+  pendiente:
+    - "enlace al video, si existe"
+- slug: "2022-10-segmentacion-automatica-de-lesiones"
+  youtube_id: "MKcRzBC-SfM"
   titulo: "Segmentación automática de lesiones en sustancia blanca cerebral usando transformers"
   fecha: "2022-10-28 17:00"
   duracion: "1:07:42"
   expositores:
     - nombre: "Francis R. Loayza"
       grado: "Dr."
-      institucion: null
+      institucion: "ESPOL, Ecuador"
       foto: "/img/expositores/francis-loayza.jpg"
-  temas: [imagenes-medicas]
+  temas:
+    - "imagenes-medicas"
   resumen: "Se presenta un método de segmentación de lesiones en sustancia blanca cerebral (WMH) usando secuencias FLAIR y T1 de resonancia magnética. Usamos la arquitectura Swin U-Net basada en transformers y comparamos el rendimiento de esta arquitectura con trabajos previos basados en redes neuronales convolucionales (CNN). Para ello se usaron 60 pares de imágenes con su correspondiente 'ground truth' obtenido a través de segmentaciones manuales realizadas por expertos. Los datos fueron proveídos por el 'MICCAI challenge'. En cada uno de los casos se obtuvieron las siguientes métricas: Dice similarity score; lesion F1 score; Hausdorff distance; and average volume difference, posicionando a esta arquitectura segunda en el ranking. Adicionalmente, se midieron los recursos computacionales como tiempo de procesamiento y memoria requerida. La ventaja de esta arquitectura es que requiere bajos recursos computacionales comparado con algoritmos basados en convolución. Por tanto, Swin U-Net podría convertirse en una herramienta prometedora para segmentación de imágenes médicas."
-  bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "sitio actual (charlas.js)"
-  pendiente: ["institución de Francis R. Loayza"]
-
-- slug: 2022-09-improving-semi-supervised-deep-learning
-  youtube_id: HqMqP4u81wg
+  bio: "Ingeniero mecánico de la ESPOL (Ecuador) y doctor en Neurociencias por la Universidad de Navarra, con trabajo en resonancia magnética funcional aplicada a la enfermedad de Parkinson. Profesor titular en la ESPOL."
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "sitio actual (charlas.js); Gmail: boletín ACHIRP (28-oct-2022)"
+  pendiente: []
+- slug: "2022-09-improving-semi-supervised-deep-learning"
+  youtube_id: "HqMqP4u81wg"
   titulo: "Improving semi-supervised deep learning under distribution mismatch for medical image analysis applications"
   fecha: "2022-09-30 17:00"
   duracion: "59:42"
   expositores:
     - nombre: "Saúl Calderón Ramírez"
       grado: "Dr."
-      institucion: null
+      institucion: "Instituto Tecnológico de Costa Rica"
       foto: "/img/expositores/saul-calderon.jpg"
-  temas: [imagenes-medicas, aprendizaje-profundo]
+  temas:
+    - "imagenes-medicas"
+    - "aprendizaje-profundo"
   resumen: "Deep learning methodologies have shown outstanding success in different image analysis applications. They rely on the abundance of labelled observations to build the model. However, frequently it is expensive to gather labelled observations of data, making the usage of deep learning models imprudent. Different practical examples of this challenge can be found in the analysis of medical images. For instance, labelling images to solve medical imaging problems require expensive labelling efforts, as experts (i.e., radiologists) are required to produce reliable labels. Semi-supervised learning is an increasingly popular alternative approach to deal with small labelled datasets and increase model test accuracy, by leveraging unlabelled data. However, in real-world usage settings, an unlabelled dataset might present a different distribution than the labelled dataset (i.e., the labelled dataset was sampled from a target clinic and the unlabelled dataset from a source clinic). There are different causes for a distribution mismatch between the labelled and the unlabelled dataset: a prior probability shift, a set of observations from unseen classes in the labelled dataset, and a covariate shift of the features. In this work, we assess the impact of this phenomena, for the state of the art semi-supervised model known as MixMatch. We evaluate both label and feature distribution mismatch impact in MixMatch in a real-world application: the classification of chest X-ray images for COVID-19 detection. We also test the performance gain of using MixMatch for malignant cancer detection using mammograms. For both study cases we managed to build new datasets from a private clinic in Costa Rica. We propose different approaches to address different causes of a distribution mismatch between the labelled and unlabelled datasets. First, regarding the prior probability shift, a simple model-oriented approach to deal with this challenge, is proposed. According to our experiments, the proposed method yielded accuracy gains of up to 14% statistical significance. As for more challenging distribution mismatch settings caused by a covariate shift in the feature space and sampling unseen classes in the unlabelled dataset we propose a data-oriented approach to deal with such challenges. As an assessment tool, we propose a set of dataset dissimilarity metrics designed to measure how much performance benefit a semi-supervised training regime can get from using a specific unlabelled dataset over another. Also, two techniques designed to score each unlabelled observation according to how much accuracy might bring including such observation into the unlabelled dataset for semi-supervised training are proposed. These scores can be used to discard harmful unlabelled observations. The novel methods use a generic feature extractor to build a feature space where the metrics and scores are computed. The dataset dissimilarity metrics yielded a linear correlation of up to 90% to the performance of the state-of-the-art Mix[1]Match semi-supervised training algorithm, suggesting that such metrics can be used to assess the quality of an unlabelled dataset. As for the scoring methods for unlabelled data, according to our tests, using them to discard harmful unlabelled data, was able to increase the performance of MixMatch to around 20%."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "sitio actual (charlas.js)"
-  pendiente: ["institución de Saúl Calderón Ramírez"]
-
-- slug: 2022-07-inteligencia-artificial-en-medicina
-  youtube_id: eBOaNjeBuus
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "sitio actual (charlas.js); Gmail: boletín ACHIRP (28-sep-2022)"
+  pendiente: []
+- slug: "2022-07-inteligencia-artificial-en-medicina"
+  youtube_id: "eBOaNjeBuus"
   titulo: "Inteligencia artificial en medicina: aplicaciones, desafíos y riesgos"
   fecha: "2022-07-29 17:00"
   duracion: "57:33"
   expositores:
     - nombre: "Rodrigo Salas"
       grado: "Dr."
-      institucion: null
+      institucion: "Universidad de Valparaíso"
       foto: "/img/expositores/rodrigo-salas.jpg"
-  temas: [salud]
+  temas:
+    - "salud"
   resumen: "La Inteligencia Artificial ha experimentado un fuerte crecimiento tanto científico como tecnológico en los últimos años. En específico, las técnicas de Machine Learning y Deep Learning se han aplicado de forma exitosa en el procesamiento y análisis de los datos médicos, contribuyendo al apoyo de toma de decisiones a los profesionales de la Salud. En esta presentación se expondrá algunos casos de estudio sobre la aplicación de la Inteligencia Artificial en Medicina. Posteriormente se presentarán algunos desafíos actuales y los potenciales riesgos de esta tecnología en Medicina y el Cuidado de la Salud."
   bio: ""
-  modalidad: online
-  estado: publicada
-  fuente: "sitio actual (charlas.js)"
-  pendiente: ["institución de Rodrigo Salas"]
-
-- slug: 2022-07-aprendizaje-profundo-para-la
-  youtube_id: 4iZAnOqyzvM
+  modalidad: "online"
+  estado: "publicada"
+  fuente: "sitio actual (charlas.js); Gmail: dominio de su correo institucional"
+  pendiente: []
+- slug: "2022-07-aprendizaje-profundo-para-la"
+  youtube_id: "4iZAnOqyzvM"
   titulo: "Aprendizaje profundo para la detección de peatones y señales de tráfico"
   fecha: "2022-07-01 17:00"
   duracion: "42:56"
@@ -588,16 +696,17 @@
       grado: "Dr."
       institucion: "Universidad de las Fuerzas Armadas ESPE"
       foto: "/img/expositores/marco-flores.jpg"
-  temas: [vision-por-computador, aprendizaje-profundo]
+  temas:
+    - "vision-por-computador"
+    - "aprendizaje-profundo"
   resumen: "Este campo de investigación es importante debido a los altos índices de siniestralidad vial alrededor del mundo, y para el desarrollo de sistemas avanzados de asistencia a la conducción, como parte de los vehículos inteligentes y autónomos.En esta charla se presentan algunas aplicaciones de visión por computador y aprendizaje profundo enfocados en la detección y reconocimiento de señales de tráfico y la detección de peatones.  El primero de ellos está especializado en señales de tráfico del Ecuador; mientras que el segundo está enfocado en utilizar imágenes en el infrarrojo para detectar peatones en la noche."
   bio: "Académico de la Universidad De Las Fuerzas Armadas Espe"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2022-05-inteligencia-computacional-aplicada-a
-  youtube_id: ZKhzrtFwi4o
+- slug: "2022-05-inteligencia-computacional-aplicada-a"
+  youtube_id: "ZKhzrtFwi4o"
   titulo: "Inteligencia Computacional Aplicada a analítica de negocios: Ventajas y Desafíos"
   fecha: "2022-05-27 17:00"
   duracion: "1:01:29"
@@ -606,16 +715,16 @@
       grado: "Dr."
       institucion: "Universidad de Chile"
       foto: "/img/expositores/sebastian-maldonado.jpg"
-  temas: [ciencia-de-datos]
+  temas:
+    - "ciencia-de-datos"
   resumen: "El aprendizaje de máquinas y la inteligencia artificial son herramientas extremadamente útiles para mejorar la toma de decisiones en empresas. Él área que estudia las complejidades del uso de modelos matemáticos en empresas se conoce como business analytics, y engloba la modelación predictiva basada en modelos estadísticos y de aprendizaje de máquinas más el uso de optimización y computación evolutiva. En esta charla se exploran diferentes aplicaciones de negocios que pueden ser abordadas por la inteligencia computacional, tales como la fuga de clientes, asignación de créditos, y experiencia del consumidor (Customer eXperience, o CX). El foco de la charla es discutir las complejidades que se enfrentan al trabajar con datos de clientes, como la dimensionalidad, el desbalance de clases, o los cambios estructurales en datos. Se proponen soluciones novedosas basadas en Support Vector Machines (SVMs) y aprendizaje profundo para datos tradicionales y basados en texto."
   bio: "Académico Departamento de Control de Gestion y Sistemas de Informacion(DCS), Universidad de Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2022-04-sistemas-inteligentes-para-el
-  youtube_id: Qs1DiykS6GU
+- slug: "2022-04-sistemas-inteligentes-para-el"
+  youtube_id: "Qs1DiykS6GU"
   titulo: "Sistemas inteligentes para el bienestar de las personas: Priorización de pacientes crónicos en tiempos de pandemia"
   fecha: "2022-04-29 17:00"
   duracion: "1:04:22"
@@ -624,16 +733,16 @@
       grado: "Dr.(c)"
       institucion: "Universidad Católica del Maule"
       foto: "/img/expositores/fabian-silva.jpg"
-  temas: [salud]
+  temas:
+    - "salud"
   resumen: "La pandemia generada por el coronavirus ha intensificado la tensión en todos los procesos de atención médica, especialmente en las listas de espera de pacientes cónicos que están bajo control médico. En Chile, la pandemia ha provocado un aumento de 52 mil personas en espera de atenciones. Por ello, un hospital de alta complejidad (HCH) en Chile ha ideado un sistema inteligente, basado en el análisis de datos y en la experiencia de los expertos del área, que permite priorizar a la población de pacientes crónicos que se encuentran en espera. La herramienta incluye tres aportes metodológicos: primero, desarrollo de un score de eventos críticos; segundo, construcción de un score basado en criterios clínicos; y tercero, el desarrollo del sistema inteligente que incluye una metodología dinámica e híbrida para la selección de pacientes, la cual vincula el dinamismo de los eventos críticos, los criterios clínicos y la vulnerabilidad o riesgo del paciente en espera. El sistema se implementó en la unidad de Cardiología del HCH durante el año 2021 y permitió: primero, aumentar un 40% la pertinencia de pacientes; segundo, ahorrar un 46% de horas médicas en el proceso; tercero, reducir la vulnerabilidad de los pacientes en un 45%; y cuarto, se observó una reducción de un 19% de los eventos críticos, lo que pudo haber sido originado por una mejor gestión médica de los casos como por el apoyo del sistema."
   bio: "Académico Universidad Católica del Maule. Candidato a Doctor, Doctorado Sistemas de Ingeniería Utalca Acádemico"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2022-03-predicting-fan-engagement-and
-  youtube_id: j169VPITN7I
+- slug: "2022-03-predicting-fan-engagement-and"
+  youtube_id: "j169VPITN7I"
   titulo: "Predicting fan engagement and social media metrics from unstructured data content using deep learning"
   fecha: "2022-03-25 17:00"
   duracion: "1:08:54"
@@ -642,16 +751,17 @@
       grado: null
       institucion: "Universidad de Chile"
       foto: "/img/expositores/david-diaz.jpg"
-  temas: [nlp, aprendizaje-profundo]
+  temas:
+    - "nlp"
+    - "aprendizaje-profundo"
   resumen: "This study presents a research approach for predicting social media performance metrics and fan reactions and emotions of posts published by Manchester United Football Club (MUFC) in their brand Instagram account. We propose an AI approach (deep learning architecture) that processes and extracts features from content published by the MUFC and use those features to predict the level of fan engagement as captured by Instagram performance metrics: number of likes, comments and shares. In addition, the given features were also utilized to predict the level of fans’ emotions, such as, surprise, joy and sadness, and positive, negative and neutral sentiments that each post will elicit. Our sample included all post generated by MUFC and samples of their fans replies between January 2014 and December 2020"
   bio: "Facultad de Economía y Negocios Departamento de Admnistración, Universidad de Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2021-11-explicabilidad-en-procesamiento-de
-  youtube_id: pPoeMzJwLTw
+- slug: "2021-11-explicabilidad-en-procesamiento-de"
+  youtube_id: "pPoeMzJwLTw"
   titulo: "Explicabilidad en Procesamiento de Lenguaje Natural"
   fecha: "2021-11-26 17:00"
   duracion: "1:01:50"
@@ -660,16 +770,17 @@
       grado: "Dr."
       institucion: "Universidad Adolfo Ibáñez"
       foto: "/img/expositores/john-atkinson.jpg"
-  temas: [nlp, xai]
+  temas:
+    - "nlp"
+    - "xai"
   resumen: "En esta charla se presentará uno de los primeros enfoques computacionales en el mundo para proveer explicabilidad en los descubrimientos realizados en tareas de procesamiento de lenguaje y en particular, analítica de datos textuales. El modelo sigue un análogo al método científico en la forma en que descubre hipótesis, conecta conocimiento lingüístico y evalúa los resultados utilizando criterios multi-objetivo. Para este objetivo, el enfoque combina nuevos modelos de computación evolutiva mullti-objetivo para procesamiento de lenguaje natural con métodos de análisis semántico basado en corpus. Como un todo, el enfoque apunta a descubrir patrones interesantes desde colecciones de documentos técnicos en forma explicativa. Se presentarán algunos resultados preliminares que han sido evaluados y contrastados con especialistas humanos, y que muestra la promesa de este tipo de enfoques para proporcionar explicabilidad en tareas de análisis textual."
   bio: "Profesor Titular Facultad de Ingeniería y Ciencias Universidad Adolfo Ibañez Santiago, Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2021-10-saliency-for-free-saliency
-  youtube_id: UgAamxpzu-A
+- slug: "2021-10-saliency-for-free-saliency"
+  youtube_id: "UgAamxpzu-A"
   titulo: "Saliency for free: saliency prediction as a side-effect of object recognition"
   fecha: "2021-10-29 17:00"
   duracion: "47:33"
@@ -678,16 +789,16 @@
       grado: "Dra."
       institucion: "Universidad del Bío-Bío"
       foto: "/img/expositores/carola-figueroa.jpg"
-  temas: [vision-por-computador]
+  temas:
+    - "vision-por-computador"
   resumen: "La saliencia es la capacidad perceptiva de nuestro sistema visual para enfocar nuestra atención (es decir, la mirada) en objetos relevantes. Las redes neuronales para la estimación de la saliencia requieren un \"ground truth\" de mapas de  saliencia que generalmente se logran mediante experimentos de seguimiento ocular. En nuestro enfoque, los mapas de saliencia se aprenden como un efecto secundario del entrenamiento de una red de reconocimiento de objetos que está dotada de una rama de  saliencia . Extensos experimentos llevados a cabo en conjuntos de datos de  saliencia  tanto reales como sintéticos demostraron que nuestro enfoque es capaz de generar mapas de  saliencia precisos, logrando resultados competitivos en conjuntos de datos tanto sintéticos como reales en comparación con los métodos que requieren datos de verdad del terreno."
   bio: "Universidad del Bio-Bio, Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2021-09-nuevos-avances-en-la
-  youtube_id: e58_cHYCBjA
+- slug: "2021-09-nuevos-avances-en-la"
+  youtube_id: "e58_cHYCBjA"
   titulo: "Nuevos avances en la congruencia de fase"
   fecha: "2021-09-24 17:00"
   duracion: "1:00:48"
@@ -700,16 +811,16 @@
       grado: "MSc."
       institucion: "Universidad de Ibagué, Colombia"
       foto: null
-  temas: [vision-por-computador]
+  temas:
+    - "vision-por-computador"
   resumen: "La congruencia de fase es una técnica que ha sido utilizada para la detección de bordes, esquinas y simetría, cuya implementación mediante filtros monogénicos ha mejorado notablemente su coste computacional. Sin embargo, a pesar de sus ventajas es aún una técnica relativamente desconocida. En esta presentación hacemos una breve introducción de la congruencia de fase y los avances desarrollados en el semillero de investigación"
   bio: "Universidad de Ibagué, Tolima, Colombia."
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2021-08-computacion-de-alto-rendimiento
-  youtube_id: 6630bYTj4rQ
+- slug: "2021-08-computacion-de-alto-rendimiento"
+  youtube_id: "6630bYTj4rQ"
   titulo: "Computación de alto rendimiento y biometría"
   fecha: "2021-08-27 17:00"
   duracion: "54:23"
@@ -718,16 +829,17 @@
       grado: "Dr."
       institucion: "Universidad Católica del Maule"
       foto: null
-  temas: [biometria, computacion]
+  temas:
+    - "biometria"
+    - "computacion"
   resumen: "Esta charla comenzará presentando una introducción al área de Computación de Alto Rendimiento y ejemplo de problemas que es capaz de resolver. También, se verá el desarrollo de aplicaciones utilizando GPU (Graphic Process Unit), así como su arquitectura. Posteriormente, se presentarán prototipos tecnológicos desarrollados en el Laboratorio LITRP (www.litrp.cl) que tienen relación con distintos métodos biométricos usados en plataformas de hardware de alto rendimiento, y que permiten el uso de bases de datos de gran tamaño (decenas de millones de datos biométricos)."
   bio: "Universidad Católica del Maule, Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2021-07-recuperacion-de-imagenes-basada
-  youtube_id: jeg6gKV3Yxg
+- slug: "2021-07-recuperacion-de-imagenes-basada"
+  youtube_id: "jeg6gKV3Yxg"
   titulo: "Recuperación de imágenes basada en bocetos (sketch-based image retrieval)"
   fecha: "2021-07-30 17:00"
   duracion: "1:21:37"
@@ -736,16 +848,16 @@
       grado: "Dr."
       institucion: "Impresee y Universidad de Chile"
       foto: null
-  temas: [vision-por-computador]
+  temas:
+    - "vision-por-computador"
   resumen: "Un sketch es una simple abstracción que representa la forma primitiva y natural de comunicación entre los seres humanos y está asociada al desarrollo cognitivo en la infancia. Así, en los últimos años hemos visto un creciente interés por la comunidad de visión por computadora en generar representaciones efectivas de estas abstracciones en diversas tareas como recuperación de imágenes basadas en sketches o en generación de imágenes fotorrealistas a través de sketches. En esta charla describiremos el estado del arte en la recuperación de imágenes basada en sketches, particularmente bajo modelos de deep learning. Además, revisaremos aplicaciones industriales y discutiremos desafíos existentes."
   bio: "Impresee eCommerce Labs Universidad de Chile, Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2021-06-clasificacion-usando-maquinas-de
-  youtube_id: ZVsI1xm_vHc
+- slug: "2021-06-clasificacion-usando-maquinas-de"
+  youtube_id: "ZVsI1xm_vHc"
   titulo: "Clasificación usando máquinas de vectores de soporte (SVM)"
   fecha: "2021-06-25 17:00"
   duracion: "1:26:07"
@@ -754,16 +866,16 @@
       grado: "Dr."
       institucion: "Universidad de Buenos Aires, Argentina"
       foto: null
-  temas: [aprendizaje-automatico]
+  temas:
+    - "aprendizaje-automatico"
   resumen: "Las Máquinas de Vectores de Soporte proveen un modelo lineal para clasificación. Plantean un problema de optimización cuadrática con restricciones mediante el cual se halla un separador lineal con margen óptimo, con el objetivo de mejorar la capacidad de generalización del mismo. En esta charla veremos el planteamiento teórico fundamental de este método para clasificación de dos clases separables y extensiones del mismo para casos no separables y para SVMs utilizando Kernels."
   bio: "Universidad de Buenos Aires, Argentina"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2021-05-prediccion-automatica-de-atributos
-  youtube_id: mWqNCHurSr0
+- slug: "2021-05-prediccion-automatica-de-atributos"
+  youtube_id: "mWqNCHurSr0"
   titulo: "Predicción automática de atributos faciales (aproximación lineal)"
   fecha: "2021-05-28 17:00"
   duracion: "1:03:22"
@@ -772,16 +884,17 @@
       grado: "Dr."
       institucion: "Universidad Católica del Norte"
       foto: "/img/expositores/juan-bekios.jpg"
-  temas: [vision-por-computador, biometria]
+  temas:
+    - "vision-por-computador"
+    - "biometria"
   resumen: "En la actualidad, debido al rol que las redes sociales ocupan en la interacción de las personas, se produce una gran cantidad de información multimedia. Se estima que un 31% de la población mundial utiliza activamente estos medios, destinando en promedio 96 minutos diarios a visualizar y subir contenidos en línea. Si se observa adecuadamente, esta huella digital del quehacer diario resulta una fuente de información única sobre los patrones de comportamiento y los estados emocionales que cada persona experimenta en su relación consigo misma y con el entorno. En ese contexto, desarrollar estimadores multidimensionales para la interpretación de dichos estados emocionales y sus atributos faciales asociados adquieren un alto valor. A nivel teórico el estudio de estimadores basados en un enfoque multidimensional presenta una serie de desafíos de interés para la comunidad científica, entre ellos el análisis de correlaciones entre las distintas variables, como también el análisis de las salidas de estos modelos a través de técnicas como redes neuronales, redes bayesianas, ontológicas y sistemas basados en conocimiento con el fin de extraer la semántica de las emociones, y contexto, en los datos. A nivel práctico existe un sin número de aplicaciones, en particular, cobra relevancia la interpretación psicológica del estado emocional a partir de estos estimadores, debido al rol que cumplen en su regulación de la interacción social."
   bio: "Universidad Católica del Norte, Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2021-01-enfoques-de-aprendizaje-automatico
-  youtube_id: EJekz_DJ-H0
+- slug: "2021-01-enfoques-de-aprendizaje-automatico"
+  youtube_id: "EJekz_DJ-H0"
   titulo: "Enfoques de aprendizaje automático para aplicaciones de neuroingeniería"
   fecha: "2021-01-29 17:00"
   duracion: "1:22:29"
@@ -790,16 +903,17 @@
       grado: "Dr."
       institucion: "Universidad Nacional de Colombia"
       foto: null
-  temas: [salud, aprendizaje-automatico]
+  temas:
+    - "salud"
+    - "aprendizaje-automatico"
   resumen: "La neuro-ingeniería y sus fascinantes aplicaciones han permitido avanzar en el conocimiento del cerebro humano a partir de la codificación de patrones espacio-temporales bajo condiciones no estacionarias. En particular, el estudio de la actividad eléctrica cerebral se aborda generalmente desde el procesamiento de señales de electroencefalografía-EEG, dado su fácil acceso y su relativo bajo costo. No obstante, aunque los registros(EEG) poseen una resolución temporal aceptable, su resolución espacial es limitada, sin mencionar los desafíos relacionados con el ruido y las dinámicas no-estacionarias presentes en tareas de neuro-ingeniería a partir de EEG; por ejemplo, en sistemas de interacción cerebro computador (ICC). La presente charla pretende divulgar los avances recientes de los investigadores y estudiantes adscritos al Grupo de Control y Procesamiento Digital de Señales de la Universidad Nacional de Colombia, a partir del desarrollo de métodos de aprendizaje de máquina para la extracción de patrones relevantes e interpretables orientados a neuro-ingeniería, con especial interés en la implementación de ICC desde EEG. Los métodos desarrollados incluyen: (i) procesamiento de señales multi-canal mediante representaciones núcleo orientadas a la estimación de conectividades funcionales y efectivas desde EEG; (ii) técnicas basadas en riesgo empírico sobre espacios de Hilbert con núcleo reproductivo orientadas a la extracción de información discriminante e interpretable en ICC; y (iii) aproximaciones basadas en aprendizaje profundo para la generación de mapas tiempo, frecuencia y espacio desde registros EEG. Finalmente, se discutirán las aproximaciones de aprendizaje de máquina sobre las que se está trabajando y se pretende trabajar con base en los resultados obtenidos."
   bio: "Universidad Nacional de Colombia, Colombia"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2020-11-inteligencia-artificial-aplicada-en
-  youtube_id: hM_9bvGJI_4
+- slug: "2020-11-inteligencia-artificial-aplicada-en"
+  youtube_id: "hM_9bvGJI_4"
   titulo: "Inteligencia artificial aplicada en el campo y la construcción"
   fecha: "2020-11-27 17:00"
   duracion: "1:34:05"
@@ -808,16 +922,17 @@
       grado: "Dr."
       institucion: "Near Earth Autonomy, EE. UU."
       foto: null
-  temas: [industria, robotica]
+  temas:
+    - "industria"
+    - "robotica"
   resumen: "El uso de técnicas de la Inteligencia Artificial en aplicaciones prácticas está creciendo en varias industrias. En general, la automatización de maquinarias en el campo y de construcción demandan mejor desempeño en los sistemas de detección de personas para evitar accidentes en la operación de equipos autónomos. Además, del uso en seguridad de equipos automatizados, las técnicas de Inteligencia Artificial tienen un potencial en soluciones de mejoría de las tareas agrícolas o de construcción, como reconocimiento de enfermedades o malezas, para el cuidado de cultivos u optimización de labores de construcción. Esta charla muestra ejemplos de estas aplicaciones, el valor que agrega al proceso productivo, el beneficio a la sustentabilidad, así como algunos de los desafíos en la verificación y validación del desempeño de estas nuevas herramientas en condiciones reales de uso."
   bio: "Near Earth Autonomy Inversionista en Innovación Tecnología Agro y Automatización USA"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2020-10-reconocimiento-automatico-del-patron
-  youtube_id: dsFOiVdNFis
+- slug: "2020-10-reconocimiento-automatico-del-patron"
+  youtube_id: "dsFOiVdNFis"
   titulo: "Reconocimiento automático del patrón sísmico de la actividad de los volcanes chilenos"
   fecha: "2020-10-30 17:00"
   duracion: "1:04:51"
@@ -826,16 +941,16 @@
       grado: "Dra."
       institucion: "Universidad de La Frontera"
       foto: null
-  temas: [medio-ambiente]
+  temas:
+    - "medio-ambiente"
   resumen: "Chile es un Laboratorio natural para el estudio y comprensión de los volcanes. El Observatorio Volcanológico de los Andes Sur es la institución pública a cargo de monitoreo los 43 volcanes más activos de nuestro país. Esta es una labor titánica desde el punto de vista de la cantidad de información a procesar y requiere de herramientas que permitan automatizar ciertos procesos muy demandantes. ¿Qué rol juega el reconocimiento de patrones? Esta charla muestra un ejemplo de aplicación."
   bio: "Universidad de la Frontera Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []
-
-- slug: 2020-10-generacion-de-grafos-condicionada
-  youtube_id: H8PlfFG-TGA
+- slug: "2020-10-generacion-de-grafos-condicionada"
+  youtube_id: "H8PlfFG-TGA"
   titulo: "Generación de grafos condicionada a entidades para detección de polarización y controversia en redes sociales"
   fecha: "2020-10-02 17:00"
   duracion: "1:02:08"
@@ -844,16 +959,17 @@
       grado: "Dr."
       institucion: "Universidad Técnica Federico Santa María"
       foto: null
-  temas: [nlp]
+  temas:
+    - "nlp"
   resumen: ""
   bio: "Universidad Técnica Federico Santa María, Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
-  pendiente: ["resumen"]
-
-- slug: 2020-10-explorando-las-biometrias-de
-  youtube_id: bDnJ2OxoY6g
+  pendiente:
+    - "resumen"
+- slug: "2020-10-explorando-las-biometrias-de"
+  youtube_id: "bDnJ2OxoY6g"
   titulo: "Explorando las biometrías de venas de la palma de la mano para un reconocimiento robusto de personas"
   fecha: "2020-10-02 17:00"
   duracion: "1:41:12"
@@ -862,10 +978,11 @@
       grado: "Dr."
       institucion: "Universidad Católica del Maule"
       foto: "/img/expositores/ruber-hernandez.jpg"
-  temas: [biometria]
+  temas:
+    - "biometria"
   resumen: "Los procesos de identificación biométrica de personas son mecanismos esenciales en la sociedad moderna. El reconocimiento de venas de la palma de la mano es una técnica biométrica emergente que tiene varias ventajas, especialmente en términos de seguridad contra la falsificación y por su estabilidad en el tiempo. Por otra parte, los sistemas biométricos basados en venas de la palma se caracterizan por su adquisición de datos sin contacto, lo que los hace más adecuados para un sinnúmero  aplicaciones del mundo actual. En esta charla se ofrecerá un acercamiento al estado del arte de esta novedosa técnica biométrica, explorando sus principales características, resultados, usos y desafíos. Asimismo, se presentarán los resultados obtenidos por el Laboratorio de Investigaciones Tecnológicas en Reconocimiento de Patrones (LITRP) de la Universidad Católica del Maule."
   bio: "Universidad Católica del Maule, Chile"
-  modalidad: online
-  estado: publicada
+  modalidad: "online"
+  estado: "publicada"
   fuente: "sitio actual (charlas.js)"
   pendiente: []

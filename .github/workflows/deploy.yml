@@ -2,12 +2,11 @@
 # Requiere activar Pages con "Source: GitHub Actions" en Settings → Pages.
 # Mientras no exista el dominio propio, Pages publica en https://achirp-cl.github.io/sitio-web
 # y la ruta base se toma automáticamente de configure-pages.
-# La rama rediseno-astro también publica mientras dura la revisión del diseño (sacar al unir a main).
 name: Publicar sitio
 
 on:
   push:
-    branches: [main, rediseno-astro]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
