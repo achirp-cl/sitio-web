@@ -14,6 +14,7 @@ const {
 const tituloCompleto = titulo ? `${titulo} · ACHIRP` : 'ACHIRP · Asociación Chilena de Reconocimiento de Patrones';
 const canonica = new URL(Astro.url.pathname, Astro.site);
 const imagenAbs = new URL(imagen, Astro.site);
+const vistaPrevia = import.meta.env.PUBLIC_VISTA_PREVIA === 'true';
 ---
 <!doctype html>
 <html lang={idioma}>
@@ -22,6 +23,7 @@ const imagenAbs = new URL(imagen, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tituloCompleto}</title>
     <meta name="description" content={descripcion} />
+    {vistaPrevia && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonica} />
     <link rel="icon" type="image/png" href={url('/favicon.png')} />
     <link rel="sitemap" href={url('/sitemap.xml')} />
