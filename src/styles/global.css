@@ -96,6 +96,13 @@ p { margin: 0 0 1em; }
 .prosa { max-width: 70ch; }
 .prosa p, .prosa li { color: var(--texto-2); }
 
+/* Fotos de personas con el color de la marca (duotono índigo-magenta); al pasar el cursor se ve la foto original */
+.foto-marca { position: relative; overflow: hidden; background: var(--indigo); isolation: isolate; }
+.foto-marca img { filter: grayscale(1) contrast(1.08) brightness(1.05); transition: filter .3s ease; }
+.foto-marca::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, var(--indigo) 10%, var(--magenta) 100%); mix-blend-mode: color; opacity: .9; transition: opacity .3s ease; pointer-events: none; }
+.foto-marca:hover::after, .foto-marca:focus-within::after { opacity: 0; }
+.foto-marca:hover img, .foto-marca:focus-within img { filter: none; }
+
 /* Barra de revisión (solo en la página privada de revisión) */
 .barra-revision { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem 1.25rem; padding: .55rem 1rem; background: #1b1838; color: #fff; font-size: .9rem; font-weight: 600; }
 .barra-revision .barra-titulo { opacity: .8; }

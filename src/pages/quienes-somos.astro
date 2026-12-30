@@ -43,10 +43,12 @@ const objetivos = [
       <ul class="rejilla directiva">
         {directiva.map((m) => (
           <li class="tarjeta-simple persona">
-            {m.foto && <img src={url(m.foto)} alt={`Fotografía de ${m.nombre}`} width="120" height="120" loading="lazy" />}
-            <h3>{m.nombre}</h3>
-            <p class="cargo">{m.cargo}</p>
-            <p class="inst">{m.institucion}</p>
+            {m.foto && <div class="foto-marca"><img src={url(m.foto)} alt={`Fotografía de ${m.nombre}`} width="400" height="300" loading="lazy" /></div>}
+            <div class="datos">
+              <p class="cargo">{m.cargo}</p>
+              <h3>{m.nombre}</h3>
+              <p class="inst">{m.institucion}</p>
+            </div>
           </li>
         ))}
       </ul>
@@ -60,8 +62,10 @@ const objetivos = [
   .objetivos h3::before { content: counter(obj, decimal-leading-zero); display: block; color: var(--acento); font-size: .9rem; margin-bottom: .3rem; }
   .objetivos p { margin: 0; color: var(--texto-2); }
   .directiva { grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
-  .persona { text-align: center; }
-  .persona img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 auto 1rem; }
-  .cargo { color: var(--acento); font-weight: 650; margin: 0; }
+  .persona { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+  .persona img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 25%; }
+  .datos { padding: 1rem 1.25rem 1.25rem; border-top: 3px solid var(--acento); flex: 1; }
+  .datos h3 { margin: .15rem 0 .25rem; font-size: 1.1rem; }
+  .cargo { color: var(--acento); font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; margin: 0; }
   .inst { color: var(--texto-3); font-size: .9rem; margin: .2rem 0 0; }
 </style>

@@ -34,7 +34,7 @@ const descripcion = c.resumen ? c.resumen.slice(0, 155).replace(/\s+\S*$/, '') +
           {c.expositores.length === 0 && <p>Por confirmar.</p>}
           {c.expositores.map((e) => (
             <div class="persona">
-              {e.foto ? <img src={url(e.foto)} alt="" width="72" height="72" loading="lazy" /> : <span class="inicial" aria-hidden="true">{e.nombre[0]}</span>}
+              {e.foto ? <span class="foto-marca foto-chica"><img src={url(e.foto)} alt="" width="72" height="72" loading="lazy" /></span> : <span class="inicial" aria-hidden="true">{e.nombre[0]}</span>}
               <div>
                 <p class="nombre">{nombreExpositor(e)}</p>
                 {e.institucion && <p class="inst">{e.institucion}</p>}
@@ -64,7 +64,8 @@ const descripcion = c.resumen ? c.resumen.slice(0, 155).replace(/\s+\S*$/, '') +
   .lateral { background: var(--fondo-suave); border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.5rem; align-self: start; position: sticky; top: 90px; }
   .lateral h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--texto-3); }
   .persona { display: flex; gap: .9rem; align-items: center; margin-bottom: 1rem; }
-  .persona img, .inicial { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; background: var(--superficie); }
+  .persona img, .inicial, .foto-chica { width: 72px; height: 72px; border-radius: 10px; object-fit: cover; flex: none; background: var(--superficie); }
+  .foto-chica { display: block; }
   .inicial { display: grid; place-items: center; font-weight: 700; font-size: 1.6rem; color: var(--acento); border: 1px solid var(--borde); }
   .nombre { font-weight: 650; margin: 0; }
   .inst { margin: 0; color: var(--texto-3); font-size: .9rem; }
