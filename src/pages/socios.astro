@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
-import { CORREO } from '../lib/sitio';
+import { CORREO, FORMULARIO_SOCIOS } from '../lib/sitio';
+const correoSocio = `mailto:${CORREO}?subject=Quiero%20ser%20socio%20de%20ACHIRP`;
+const destino = FORMULARIO_SOCIOS || correoSocio;
 const beneficios = [
   ['Parte de la IAPR', 'Al asociarte a ACHIRP formas parte de la IAPR: descuentos en sus eventos y escuelas, y en sus publicaciones (incluido el acceso abierto a actas publicadas por Springer), su boletín, becas de investigación para quienes inician su carrera y la posibilidad de integrar sus comités.'],
   ['Descuentos', 'Precios rebajados en ICPRS y en los eventos que patrocina ACHIRP.'],
@@ -29,8 +31,12 @@ const beneficios = [
   <section class="seccion seccion--suave">
     <div class="contenedor prosa">
       <h2>Cómo asociarse</h2>
-      <p>Escríbenos a <a href={`mailto:${CORREO}?subject=Quiero%20ser%20socio%20de%20ACHIRP`}>{CORREO}</a> con tu nombre, institución y área de trabajo. Te responderemos con los pasos y la cuota vigente.</p>
-      <a class="boton" href={`mailto:${CORREO}?subject=Quiero%20ser%20socio%20de%20ACHIRP`}>Quiero ser socio</a>
+      {FORMULARIO_SOCIOS ? (
+        <p>Completa el formulario de inscripción con tu nombre, institución y áreas de interés. La directiva te responderá con los pasos y la cuota vigente.</p>
+      ) : (
+        <p>Escríbenos a <a href={correoSocio}>{CORREO}</a> con tu nombre, institución y área de trabajo. Te responderemos con los pasos y la cuota vigente.</p>
+      )}
+      <a class="boton" href={destino} rel={FORMULARIO_SOCIOS ? 'noopener' : undefined}>Quiero ser socio</a>
     </div>
   </section>
 </Base>
