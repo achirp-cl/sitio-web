@@ -4,12 +4,12 @@ import { CORREO, FORMULARIO_SOCIOS } from '../lib/sitio';
 const correoSocio = `mailto:${CORREO}?subject=Quiero%20ser%20socio%20de%20ACHIRP`;
 const destino = FORMULARIO_SOCIOS || correoSocio;
 const beneficios = [
-  ['Parte de la IAPR', 'Al asociarte a ACHIRP formas parte de la IAPR: descuentos en sus eventos y escuelas, y en sus publicaciones (incluido el acceso abierto a actas publicadas por Springer), su boletín, becas de investigación para quienes inician su carrera y la posibilidad de integrar sus comités.'],
-  ['Descuentos', 'Precios rebajados en ICPRS y en los eventos que patrocina ACHIRP.'],
+  ['Parte de la IAPR', 'Al asociarte a ACHIRP también participas en la IAPR. Según la IAPR, sus miembros pueden acceder a descuentos en eventos y publicaciones que ella respalda, su boletín, becas de intercambio entre laboratorios para quienes inician su carrera y la posibilidad de integrar sus comités. Las condiciones las fija la IAPR.'],
+  ['Descuentos', 'Precios rebajados en los eventos que patrocina ACHIRP.'],
   ['Red de contactos', 'Una red científica y profesional para proyectos colaborativos en Chile y el extranjero.'],
-  ['Visibilidad', 'Más visibilidad para tu trabajo a nivel nacional e internacional, incluida la opción de presentar en el ciclo de charlas.'],
+  ['Visibilidad', 'Más visibilidad para tu trabajo a nivel nacional e internacional.'],
   ['Apoyo a eventos', 'Soporte logístico para organizar simposios y talleres locales.'],
-  ['Indexación', 'Para eventos con artículos evaluados por pares, gestionamos la indexación en Inspec (y por esa vía, normalmente, en IEEE Xplore y Scopus).'],
+  ['Indexación', 'Para eventos con artículos evaluados por pares, podemos gestionar la indexación en Inspec (y por esa vía, normalmente, en IEEE Xplore y Scopus).'],
 ];
 ---
 <Base titulo="Hazte socio" descripcion="Beneficios de ser parte de ACHIRP y cómo asociarse.">
@@ -26,6 +26,7 @@ const beneficios = [
       <ul class="rejilla beneficios">
         {beneficios.map(([t, d]) => <li class="tarjeta-simple"><h3>{t}</h3><p>{d}</p></li>)}
       </ul>
+      <p class="fuente">Los beneficios de la IAPR se describen en <a href="https://iapr.org/about-us/iapr-membership/" rel="noopener">su página de membresía</a>.</p>
     </div>
   </section>
   <section class="seccion seccion--suave">
@@ -43,4 +44,5 @@ const beneficios = [
 <style>
   ul { list-style: none; padding: 0; margin: 1.5rem 0 0; }
   .beneficios p { margin: 0; color: var(--texto-2); }
+  .fuente { margin-top: 1rem; color: var(--texto-3); font-size: .9rem; }
 </style>
