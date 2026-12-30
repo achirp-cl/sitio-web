@@ -30,3 +30,7 @@ Requiere Node 22 o superior.
 ## Propuestas visuales
 
 El diseño elegido es la propuesta A (clara, con los colores del logo y modo oscuro opcional).
+
+## Miniaturas de las charlas
+
+Cada charla con video usa `public/img/miniaturas/{youtube_id}.webp` (16:9, unos 640×360) si existe; si no, toma la miniatura de YouTube. Para una charla nueva basta con guardar su miniatura con ese nombre.

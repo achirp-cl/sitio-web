@@ -1,5 +1,5 @@
 ---
-import { type Charla, url, fechaCorta, expositoresTexto, institucionesTexto, miniatura, anio, ARTEFACTO } from '../lib/sitio';
+import { type Charla, url, fechaCorta, expositoresTexto, institucionesTexto, miniatura, miniaturaLocal, anio, ARTEFACTO } from '../lib/sitio';
 import { TEMAS } from '../content.config';
 interface Props { charla: Charla; titulo?: 'h2' | 'h3' }
 const { charla: c, titulo: H = 'h3' } = Astro.props;
@@ -9,7 +9,7 @@ const busqueda = [c.titulo, ...c.expositores.map((e) => `${e.nombre} ${e.institu
 <article class="tarjeta" data-anio={anio(c)} data-temas={c.temas.join(' ')} data-busqueda={busqueda}>
   <a class="enlace-tarjeta" href={url(`/charlas/${c.slug}`)}>
     <div class="imagen">
-      {c.youtube_id && !ARTEFACTO ? (
+      {c.youtube_id && (miniaturaLocal(c.youtube_id) || !ARTEFACTO) ? (
         <img src={miniatura(c.youtube_id, 'mq')} alt="" width="320" height="180" loading="lazy" decoding="async" />
       ) : foto ? (
         <img class="foto" src={url(foto)} alt="" width="180" height="180" loading="lazy" />

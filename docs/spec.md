@@ -251,7 +251,7 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 - Estética moderna y sobria: tipografía grande (una sola familia, p. ej. Inter), mucho espacio en blanco, cuadrícula clara.
 - Modo claro y oscuro.
 - Motivo gráfico propio del reconocimiento de patrones (puntos, grafos o señales) en la cabecera, hecho en SVG liviano.
-- Contenido visual = fotos de expositores y miniaturas de video (`https://i.ytimg.com/vi/{id}/hqdefault.jpg`).
+- Contenido visual = fotos de expositores y miniaturas de video. Las miniaturas se guardan en el sitio (`public/img/miniaturas/{youtube_id}.webp`, 16:9, tomadas de la miniatura de YouTube de cada video) para no depender de imágenes externas; si una charla no tiene archivo local, se usa la de YouTube (`https://i.ytimg.com/vi/{id}/hqdefault.jpg`), y en la vista previa privada se muestra un bloque de color con el año. Se dejó sin archivo local una miniatura que reproduce una ilustración de un libro con derechos de autor.
 - Paleta derivada del logo ACHIRP actual, con contraste AA.
 - Componentes: encabezado con navegación, bloque de próxima charla con cuenta regresiva, tarjeta de charla, cifras de impacto, pie con logos (IAPR, instituciones patrocinantes).
 - Presupuesto de rendimiento: Lighthouse ≥ 90 en las cuatro categorías en móvil.
@@ -381,6 +381,6 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 | 0.1 | 30-dic-2026 | Primer borrador a partir de la revisión del repositorio y de la lista de YouTube. |
 | 0.3 | 30-dic-2026 | Organización `achirp-cl` creada. Revisión del repositorio actual y decisión recomendada de repositorio nuevo público con historial limpio. |
 | 0.4 | 30-dic-2026 | Repositorio `achirp-cl/sitio-web` creado. Esqueleto Astro, 48 charlas, páginas, sincronización y workflows en la rama `rediseno-astro`. Dos propuestas visuales (A clara, B oscura) seleccionables con `?propuesta=a|b`. |
-| 0.6 | 30-dic-2026 | Inscripción de socios con formulario de Google (decisión 7). Eventos apoyados (LACSC 2025, workshop y panel en la Universidad de Talca) con el papel de ACHIRP; ediciones de ICPRS-19 y anteriores sin enlace porque sus sitios ya no funcionan. |
+| 0.6 | 30-dic-2026 | Miniaturas locales de 46 charlas. Inscripción de socios con formulario de Google (decisión 7). Eventos apoyados (LACSC 2025, workshop y panel en la Universidad de Talca) con el papel de ACHIRP; ediciones de ICPRS-19 y anteriores sin enlace porque sus sitios ya no funcionan. |
 | 0.5 | 30-dic-2026 | 51 charlas con datos de Gmail y Canva (11 con algún dato pendiente); fuentes de contenido (sección 2.5). GitHub Actions no asignó servidor ni en `achirp-cl` ni en el repositorio actual, así que la vista previa se revisó como página privada de Claude (compilación con `PUBLIC_ARTEFACTO=true`). César eligió la propuesta A. Nueva página ICPRS con todas sus ediciones y texto sobre la pertenencia a la IAPR. |
 | 0.2 | 30-dic-2026 | Decisiones de César: Astro, organización GitHub, datos desde YouTube, rediseño completo. Nueva sección 7 (mensaje, marca y diseño), tabla de responsabilidades (9b) e inventario de charlas con expositores. |

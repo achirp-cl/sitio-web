@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { existsSync } from 'node:fs';
 
 export type Charla = CollectionEntry<'charlas'>['data'];
 
@@ -45,8 +46,15 @@ export function institucionesTexto(c: Charla): string {
   return [...new Set(c.expositores.map((e) => e.institucion).filter(Boolean))].join(' · ');
 }
 
+/** Miniatura guardada en el sitio (public/img/miniaturas/{id}.webp), si existe.
+ * Se descargan una vez desde YouTube para no depender de imágenes externas. */
+export function miniaturaLocal(id: string): string | null {
+  return existsSync(`public/img/miniaturas/${id}.webp`) ? url(`/img/miniaturas/${id}.webp`) : null;
+}
+
+/** Miniatura local si existe; si no, la de YouTube. */
 export const miniatura = (id: string, calidad: 'hq' | 'mq' | 'maxres' = 'hq') =>
-  `https://i.ytimg.com/vi/${id}/${calidad}default.jpg`;
+  miniaturaLocal(id) ?? `https://i.ytimg.com/vi/${id}/${calidad}default.jpg`;
 
 /** "1:06:05" → 3965 segundos */
 export function segundos(d: string | null): number {

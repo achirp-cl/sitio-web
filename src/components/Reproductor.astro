@@ -1,12 +1,14 @@
 ---
 // Video de YouTube con carga diferida: muestra la miniatura y solo carga el
 // reproductor (youtube-nocookie.com) cuando la persona hace clic (spec R-C5).
-import { miniatura, ARTEFACTO } from '../lib/sitio';
+import { miniatura, miniaturaLocal, ARTEFACTO } from '../lib/sitio';
 interface Props { id: string; titulo: string }
 const { id, titulo } = Astro.props;
+const local = miniaturaLocal(id);
 ---
 {ARTEFACTO ? (
 <a class="reproductor reproductor--enlace" href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener">
+  {local && <img src={local} alt="" width="640" height="360" />}
   <span class="play" aria-hidden="true">
     <svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.3.3 34 .3 34 .3S12.7.3 7.5 1.7a8.5 8.5 0 0 0-6 6C.2 12.9.2 24 .2 24s0 11.1 1.3 16.3a8.5 8.5 0 0 0 6 6c5.2 1.4 26.5 1.4 26.5 1.4s21.3 0 26.5-1.4a8.5 8.5 0 0 0 6-6c1.3-5.2 1.3-16.3 1.3-16.3s0-11.1-1.3-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
   </span>
@@ -42,5 +44,6 @@ const { id, titulo } = Astro.props;
   .play { position: absolute; inset: 0; display: grid; place-items: center; }
   .reproductor button:hover img { opacity: 1; }
   .reproductor--enlace { display: block; background: linear-gradient(135deg, var(--primario, #29245c), var(--acento, #942682)); color: #fff; text-decoration: none; }
+  .reproductor--enlace img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .9; }
   .reproductor--enlace .ver { position: absolute; left: 0; right: 0; bottom: 1rem; text-align: center; font-weight: 600; }
 </style>
