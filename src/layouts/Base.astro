@@ -36,12 +36,10 @@ const vistaPrevia = import.meta.env.PUBLIC_VISTA_PREVIA === 'true';
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#29245c" />
     <script is:inline>
-      // Propuesta visual: ?propuesta=b (solo para revisar el diseño); modo claro/oscuro recordado.
+      // Modo claro/oscuro recordado.
       (() => {
         const r = document.documentElement;
         const leer = (s, k) => { try { return s.getItem(k); } catch { return null; } };
-        const p = new URLSearchParams(location.search).get('propuesta') || leer(sessionStorage, 'propuesta');
-        if (p === 'a' || p === 'b') { r.dataset.propuesta = p; try { sessionStorage.setItem('propuesta', p); } catch {} }
         const m = leer(localStorage, 'modo') || (!r.hasAttribute('data-revision') && matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro');
         r.dataset.modo = m;
       })();
@@ -52,11 +50,6 @@ const vistaPrevia = import.meta.env.PUBLIC_VISTA_PREVIA === 'true';
     {ARTEFACTO && (
       <div class="barra-revision">
         <span class="barra-titulo">Vista previa privada</span>
-        <div class="grupo" role="group" aria-label="Propuesta visual">
-          <span>Propuesta</span>
-          <button type="button" data-propuesta="a">A · clara</button>
-          <button type="button" data-propuesta="b">B · oscura</button>
-        </div>
         <div class="grupo" role="group" aria-label="Modo">
           <span>Modo</span>
           <button type="button" data-modo="claro">Claro</button>
@@ -68,14 +61,9 @@ const vistaPrevia = import.meta.env.PUBLIC_VISTA_PREVIA === 'true';
           const r = document.documentElement;
           const guardar = (s, k, v) => { try { s.setItem(k, v); } catch {} };
           const marcar = () => {
-            document.querySelectorAll('.barra-revision [data-propuesta]').forEach((b) =>
-              b.setAttribute('aria-pressed', String((r.dataset.propuesta || 'a') === b.dataset.propuesta)));
             document.querySelectorAll('.barra-revision [data-modo]').forEach((b) =>
               b.setAttribute('aria-pressed', String(r.dataset.modo === b.dataset.modo)));
           };
-          document.querySelectorAll('.barra-revision [data-propuesta]').forEach((b) => b.addEventListener('click', () => {
-            r.dataset.propuesta = b.dataset.propuesta; guardar(sessionStorage, 'propuesta', b.dataset.propuesta); marcar();
-          }));
           document.querySelectorAll('.barra-revision [data-modo]').forEach((b) => b.addEventListener('click', () => {
             r.dataset.modo = b.dataset.modo; guardar(localStorage, 'modo', b.dataset.modo); marcar();
           }));

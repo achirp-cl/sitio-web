@@ -29,4 +29,4 @@ Requiere Node 22 o superior.
 
 ## Propuestas visuales
 
-Mientras se elige el diseño, se puede ver la propuesta B agregando `?propuesta=b` a cualquier dirección (`?propuesta=a` vuelve a la A).
+El diseño elegido es la propuesta A (clara, con los colores del logo y modo oscuro opcional).

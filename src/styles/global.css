@@ -1,6 +1,5 @@
 /* Estilos globales ACHIRP. Colores del logo: grafito #3e3e3d, índigo #29245c, magenta #942682. */
 @import '@fontsource-variable/inter';
-@import '@fontsource-variable/space-grotesk';
 
 :root {
   --indigo: #29245c;
@@ -52,27 +51,6 @@
   color-scheme: dark;
 }
 
-/* Propuesta B: "Laboratorio" (oscura, tecnológica, titulares en Space Grotesk) */
-:root[data-propuesta='b'] {
-  --fondo: #0d0c16;
-  --fondo-suave: #14122a;
-  --superficie: #17152b;
-  --borde: #2b2850;
-  --texto: #f4f2ff;
-  --texto-2: #c9c5e8;
-  --texto-3: #9a96c0;
-  --primario: #ff5ccf;
-  --primario-texto: #0d0c16;
-  --acento: #5ce1ff;
-  --enlace: #8fe9ff;
-  --patron-punto: #5ce1ff;
-  --patron-linea: #ff5ccf;
-  --heroe-fondo: radial-gradient(1200px 500px at 70% -10%, #3a1d5e 0%, #0d0c16 60%);
-  --sombra: none;
-  --fuente-titulos: 'Space Grotesk Variable', var(--fuente);
-  --radio: 6px;
-  color-scheme: dark;
-}
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -110,7 +88,6 @@ p { margin: 0 0 1em; }
 .boton:hover { color: var(--primario-texto); transform: translateY(-1px); filter: brightness(1.1); }
 .boton--secundario { background: transparent; color: var(--texto); border-color: var(--borde); }
 .boton--secundario:hover { color: var(--texto); border-color: var(--texto-3); }
-:root[data-propuesta='b'] .boton { border-radius: var(--radio); }
 
 .rejilla { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
 .tarjeta-simple { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.5rem; box-shadow: var(--sombra); }

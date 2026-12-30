@@ -16,7 +16,6 @@
   },
   "dependencies": {
     "@fontsource-variable/inter": "^6.0.2",
-    "@fontsource-variable/space-grotesk": "^6.0.2",
     "astro": "^7.5.5",
     "yaml": "^2.9.1"
   },

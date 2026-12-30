@@ -2,9 +2,9 @@
 
 > Copia canónica en el repositorio (ADR-6). La directiva guarda copias por versión en su carpeta de trabajo.
 
-- **Versión:** 0.4, 30-dic-2026
+- **Versión:** 0.5, 30-dic-2026
 - **Dueño del documento:** César Astudillo, presidente de ACHIRP
-- **Estado:** E0 completa. E1 y E2 en construcción en la rama `rediseno-astro` de `achirp-cl/sitio-web` (sin publicar). E3 (diseño y mensaje) espera la elección de César.
+- **Estado:** E0 completa. E1 y E2 en construcción en la rama `rediseno-astro` de `achirp-cl/sitio-web` (sin publicar). E3: diseño elegido (propuesta A); faltan la aprobación de mensajes y textos y la publicación de la vista previa.
 - **Documentos relacionados (en la carpeta de trabajo de la directiva):** `00-LEEME.md`, `01-plan-resumido.md`, `charlas-inventario.csv` (reemplaza a `charlas-playlist-2026-12-30.csv`)
 
 Este documento está escrito para que una persona o cualquier asistente de IA pueda reconstruir el sitio sin depender de conversaciones anteriores. Las afirmaciones sobre el estado actual se verificaron el 30-dic-2026; lo que no se pudo verificar está marcado como **[sin verificar]**.
@@ -252,6 +252,7 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 - Componentes: encabezado con navegación, bloque de próxima charla con cuenta regresiva, tarjeta de charla, cifras de impacto, pie con logos (IAPR, instituciones patrocinantes).
 - Presupuesto de rendimiento: Lighthouse ≥ 90 en las cuatro categorías en móvil.
 - Antes de construir: revisar como referencia 3 a 5 sitios de sociedades científicas y comunidades técnicas actuales, y presentar 2 propuestas visuales (moodboard o maqueta) para que César elija.
+- **Elegida (30-dic-2026): propuesta A.** Fondo claro, colores del logo (índigo #29245c, magenta #942682, grafito #3e3e3d), tipografía Inter y modo oscuro opcional que recuerda la elección de cada visitante. La propuesta B (oscura, Space Grotesk, magenta y cian) se descartó y se quitó del código.
 
 ### 7.5 Contenidos nuevos sugeridos
 - Noticias breves en Markdown (asamblea, CIARP, premios).
@@ -306,7 +307,7 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 - **Aceptación:** el número de charlas con video en el sitio coincide con el número de videos de la lista.
 
 ### E3. Resto de secciones y diseño
-- [ ] Dos propuestas visuales presentadas y una elegida por César.
+- [x] Dos propuestas visuales presentadas y una elegida por César (propuesta A, 30-dic-2026).
 - [ ] Propuesta de valor, mensajes y textos aprobados por César.
 - [ ] Inicio, Eventos, Quiénes somos, Hazte socio, Contacto con contenido revisado por la directiva.
 - [ ] Lighthouse móvil ≥ 90 en las 4 categorías; sin errores de accesibilidad graves.
@@ -359,6 +360,7 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 2. Repositorio en la **organización de GitHub `achirp-cl`**, en un repositorio nuevo y público con historial limpio.
 3. Datos de expositores: **desde las descripciones de YouTube** (extracción inicial hecha).
 4. Alcance: **rediseño completo**, visual y de mensaje.
+5. Diseño visual: **propuesta A** (clara, colores del logo).
 
 ### Pendientes
 1. Página en inglés: sí o no (recomendado: una página breve).
@@ -372,4 +374,5 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 | 0.1 | 30-dic-2026 | Primer borrador a partir de la revisión del repositorio y de la lista de YouTube. |
 | 0.3 | 30-dic-2026 | Organización `achirp-cl` creada. Revisión del repositorio actual y decisión recomendada de repositorio nuevo público con historial limpio. |
 | 0.4 | 30-dic-2026 | Repositorio `achirp-cl/sitio-web` creado. Esqueleto Astro, 48 charlas, páginas, sincronización y workflows en la rama `rediseno-astro`. Dos propuestas visuales (A clara, B oscura) seleccionables con `?propuesta=a|b`. |
+| 0.5 | 30-dic-2026 | 51 charlas con datos de Gmail y Canva (11 con algún dato pendiente); fuentes de contenido (sección 2.5). GitHub Actions no asignó servidor ni en `achirp-cl` ni en el repositorio actual, así que la vista previa se revisó como página privada de Claude (compilación con `PUBLIC_ARTEFACTO=true`). César eligió la propuesta A. |
 | 0.2 | 30-dic-2026 | Decisiones de César: Astro, organización GitHub, datos desde YouTube, rediseño completo. Nueva sección 7 (mensaje, marca y diseño), tabla de responsabilidades (9b) e inventario de charlas con expositores. |

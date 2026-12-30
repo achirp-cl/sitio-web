@@ -55,14 +55,13 @@ const enlaces = [
   .marca-texto { display: flex; flex-direction: column; line-height: 1.1; }
   .marca-texto strong { font-family: var(--fuente-titulos); font-size: 1.2rem; letter-spacing: .02em; }
   .marca-texto small { font-size: .72rem; color: var(--texto-3); }
-  :global(:root[data-modo='oscuro']) .marca img, :global(:root[data-propuesta='b']) .marca img { filter: brightness(1.9) contrast(.9); }
+  :global(:root[data-modo='oscuro']) .marca img { filter: brightness(1.9) contrast(.9); }
   ul { list-style: none; display: flex; align-items: center; gap: 1.4rem; margin: 0; padding: 0; }
   ul a:not(.boton) { color: var(--texto-2); text-decoration: none; font-weight: 550; font-size: .97rem; }
   ul a:not(.boton):hover, ul a[aria-current='page'] { color: var(--texto); }
   ul a[aria-current='page'] { box-shadow: inset 0 -2px 0 var(--acento); }
   .boton--chico { padding: .5rem 1rem; font-size: .92rem; }
   .modo, .menu-boton { background: none; border: 1px solid var(--borde); color: var(--texto-2); border-radius: 999px; width: 38px; height: 38px; display: grid; place-items: center; cursor: pointer; }
-  :global(:root[data-propuesta='b']) .modo { display: none; }
   .menu-boton { display: none; }
   @media (max-width: 860px) {
     .menu-boton { display: grid; }
