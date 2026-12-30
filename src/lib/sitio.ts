@@ -90,7 +90,7 @@ export const ARTEFACTO = import.meta.env.PUBLIC_ARTEFACTO === 'true';
 export const LINKEDIN = 'https://www.linkedin.com/company/84805917/';
 /** Formulario de Google para hacerse socio (respuestas a una planilla y aviso a info@achirp.org).
  * Mientras esté vacío, el botón abre un correo a CORREO. */
-export const FORMULARIO_SOCIOS = '';
+export const FORMULARIO_SOCIOS = 'https://forms.gle/JyPQ6s2TsVJPhLap6';
 
 /** "2027-03-08", "2027-03-11" → "8 al 11 de marzo de 2027" */
 export function rangoFechas(inicio: string, fin: string, corto = false): string {

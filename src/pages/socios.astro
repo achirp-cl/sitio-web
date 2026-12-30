@@ -32,11 +32,11 @@ const beneficios = [
     <div class="contenedor prosa">
       <h2>Cómo asociarse</h2>
       {FORMULARIO_SOCIOS ? (
-        <p>Completa el formulario de inscripción con tu nombre, institución y áreas de interés. La directiva te responderá con los pasos y la cuota vigente.</p>
+        <p>Completa el formulario de inscripción con tus datos y áreas de interés. La directiva te responderá con los pasos y la cuota vigente. Si tienes dudas, escríbenos a <a href={correoSocio}>{CORREO}</a>.</p>
       ) : (
         <p>Escríbenos a <a href={correoSocio}>{CORREO}</a> con tu nombre, institución y área de trabajo. Te responderemos con los pasos y la cuota vigente.</p>
       )}
-      <a class="boton" href={destino} rel={FORMULARIO_SOCIOS ? 'noopener' : undefined}>Quiero ser socio</a>
+      <a class="boton" href={destino} target={FORMULARIO_SOCIOS ? '_blank' : undefined} rel={FORMULARIO_SOCIOS ? 'noopener' : undefined}>Quiero ser socio</a>
     </div>
   </section>
 </Base>

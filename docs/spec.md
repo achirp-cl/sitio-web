@@ -365,7 +365,7 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 3. Datos de expositores: **desde las descripciones de YouTube** (extracción inicial hecha).
 4. Alcance: **rediseño completo**, visual y de mensaje.
 5. Diseño visual: **propuesta A** (clara, colores del logo).
-7. **Inscripción de socios con formulario de Google:** el botón "Quiero ser socio" llevará a un formulario de Google que César crea (siete preguntas: nombre, correo, institución, situación actual, áreas de interés, cómo conoció ACHIRP y consentimiento de uso de datos). Las respuestas quedan en una planilla y cada una envía un aviso a info@achirp.org. En el código, la constante `FORMULARIO_SOCIOS` de `src/lib/sitio.ts` recibe el enlace; mientras esté vacía, el botón abre un correo a info@achirp.org.
+7. **Inscripción de socios con formulario de Google:** el botón "Quiero ser socio" llevará a un formulario de Google que César crea (siete preguntas: nombre, correo, institución, situación actual, áreas de interés, cómo conoció ACHIRP y consentimiento de uso de datos). Las respuestas quedan en una planilla y cada una envía un aviso a info@achirp.org. César creó el formulario el 30-dic-2026 (https://forms.gle/JyPQ6s2TsVJPhLap6). Su enlace está en la constante `FORMULARIO_SOCIOS` de `src/lib/sitio.ts`; el botón lo abre en una pestaña nueva y la página deja info@achirp.org como contacto para dudas. Si la constante queda vacía, el botón vuelve a abrir un correo.
 6. **ICPRS** tiene página propia (`/icprs`), entrada en el menú y una franja en la portada con la próxima edición: es la conferencia estrella de ACHIRP.
 
 ### Pendientes
