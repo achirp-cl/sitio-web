@@ -66,6 +66,13 @@ Lista de YouTube **"Charlas ACHIRP"**, canal **ACHIRP Videos** (`@achirpvideos78
 - 25 videos (posiciones 1-25, aprox. jul-2023 a dic-2026) no están en el sitio.
 - La charla de Max Chacón (25-nov-2022, por Zoom) está en el sitio pero no en la lista.
 
+### 2.5 Otras fuentes de contenido (agregadas el 30-dic-2026)
+- **Correos de ACHIRP en el Gmail del presidente:** anuncios del ciclo de webinars (boletines enviados desde info@achirp.org y mensajes a las listas ic-chile, clei-difusion, spc-l y la lista ACHIRP Comunidad) y correos de Eventbrite (confirmaciones y recordatorios). Sirvieron para completar fechas, horas, expositores, instituciones y resúmenes. Revelaron 3 charlas de 2023 que no están en la lista de YouTube (Gonzalo A. Ruz, Violeta Chang y Oscar Mendez).
+- **Canva, diseño "WEBINAR ACHIRP"** (54 páginas, afiches de cada charla en formato YouTube y en formato para correos y difusión): fuente de resúmenes, biografías y fechas, y de la identidad visual de los afiches. Se usa solo como lectura.
+- **LinkedIn de ACHIRP:** https://www.linkedin.com/company/84805917/ (enlazado en el pie y en Contacto).
+- **Eventbrite** de ACHIRP: inscripciones de cada charla; la directiva puede consultarlo para los datos que sigan pendientes.
+Cada dato agregado registra su origen en el campo `fuente` de `charlas.yaml`.
+
 ### 2.4 Problemas del estado actual
 1. Contenido detenido en jun-2023.
 2. Agregar una charla exige editar JavaScript, importar imágenes y recompilar con herramientas obsoletas.
@@ -291,7 +298,7 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 - **Aceptación:** un cambio de texto en Markdown aparece publicado sin intervención manual.
 
 ### E2. Charlas
-- [x] `charlas.yaml` con 48 entradas (47 videos + Max Chacón sin video); 33 con datos en el campo `pendiente`.
+- [x] `charlas.yaml` con 51 entradas (47 videos + 4 charlas sin video: Max Chacón y tres de 2023 halladas en Gmail); 11 con datos en el campo `pendiente`.
 - [x] Todas las entradas 2020-2023 con expositor y resumen migrados desde `charlas.js` (los enlaces de Zoom y Eventbrite viejos no se migraron).
 - [x] Entradas 2023-2026 con expositor e institución completos o marcados en `pendiente`. Temas asignados por la IA a partir del título, para revisar.
 - [x] Página `/charlas` con filtros por año y tema y búsqueda; página por charla con video diferido.

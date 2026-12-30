@@ -6,7 +6,7 @@
 - slug: "2026-12-analisis-de-trayectorias-maritimas"
   youtube_id: "XLSNAz0wRgg"
   titulo: "Análisis de trayectorias marítimas para clasificación y detección de anomalías"
-  fecha: "2026-12-17"
+  fecha: "2026-12-17 13:00"
   duracion: "1:06:05"
   expositores:
     - nombre: "Jesús García Herrero"
@@ -16,13 +16,12 @@
   temas:
     - "series-de-tiempo"
     - "deteccion-de-anomalias"
-  resumen: ""
+  resumen: "Análisis de trayectorias de embarcaciones a partir de datos AIS, incluyendo limpieza, compresión y agrupamiento de trayectorias, para clasificar buques y detectar anomalías de forma eficiente y escalable, evaluando la precisión global y el desempeño en clases minoritarias."
   bio: ""
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2026-07-modelado-y-prediccion-de"
   youtube_id: "LTieWbCFe8Q"
   titulo: "Modelado y Predicción de la Contaminación Atmosférica en Ciudades Chilenas"
@@ -36,13 +35,12 @@
   temas:
     - "medio-ambiente"
     - "series-de-tiempo"
-  resumen: ""
+  resumen: "Desarrollo y aplicación de modelos predictivos para estimar concentraciones de material particulado en ciudades chilenas, integrando herramientas estadísticas y de aprendizaje automático para contribuir a la prevención de episodios críticos de contaminación."
   bio: ""
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video; Gmail: confirmación de inscripción de Eventbrite (30-jun-2026)"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Gmail: confirmación de inscripción de Eventbrite (30-jun-2026); Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2026-05-inteligencia-artificial-para-series"
   youtube_id: "AICjR1s4aok"
   titulo: "Inteligencia Artificial para Series de Tiempo en Salud"
@@ -50,19 +48,18 @@
   duracion: "49:08"
   expositores:
     - nombre: "Javiera T. Arias V."
-      grado: null
+      grado: "PhDc"
       institucion: "Universidad de Talca"
       foto: null
   temas:
     - "salud"
     - "series-de-tiempo"
-  resumen: ""
+  resumen: "Uso de deep learning para el análisis de series de tiempo médicas y el rol de la inteligencia artificial explicable (XAI) para interpretar decisiones de modelos complejos. Se discuten aplicaciones en salud y desafíos actuales en reconocimiento de patrones temporales."
   bio: ""
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2026-04-pinn-ing-the-balloon-caracterizacion"
   youtube_id: "WCr_VSIHl7A"
   titulo: "PINN-ing the Balloon: Caracterización de respuesta hemodinámica usando NNs Informadas por la Física"
@@ -76,13 +73,12 @@
   temas:
     - "salud"
     - "aprendizaje-profundo"
-  resumen: ""
+  resumen: "Las redes neuronales informadas por la física (PINNs) combinan aprendizaje automático y modelos físicos para estimar respuestas hemodinámicas en fMRI. \"PINN-ing the Balloon\" permite inferir variables fisiológicas ocultas desde la señal BOLD."
   bio: ""
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2026-03-interpretando-la-ia-en"
   youtube_id: "B-j0NoptrZI"
   titulo: "Interpretando la IA en radiología: caracterización de biomarcadores en neuroimágenes por resonancia magnética"
@@ -94,7 +90,7 @@
       institucion: null
       foto: null
     - nombre: "Cristian Montalba"
-      grado: null
+      grado: "MSc."
       institucion: null
       foto: null
   temas:
@@ -104,7 +100,7 @@
   bio: ""
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video; Gmail: anuncio a clei-difusion (20-mar-2026)"
+  fuente: "descripción del video; Gmail: anuncio a clei-difusion (20-mar-2026); Canva: afiches del diseño WEBINAR ACHIRP"
   pendiente:
     - "institución de Pamela Franco"
     - "institución de Cristian Montalba"
@@ -140,10 +136,10 @@
     - "xai"
     - "ciencia-de-datos"
   resumen: "Cómo integrar ciencia de datos e IA explicable para identificar patrones, implementar modelos predictivos y comprender mejor las variables más influyentes, con ejemplos prácticos en biomedicina y énfasis en la identificación de resistencia a antibióticos."
-  bio: ""
+  bio: "Ingeniera en bioinformática y PhD, académica de la Universidad Católica del Maule. Lidera investigación en aprendizaje automático para detectar resistencia a antibióticos."
   modalidad: "online"
   estado: "publicada"
-  fuente: "miniatura del video; Gmail: anuncio a la lista ACHIRP (26-sep-2025)"
+  fuente: "miniatura del video; Gmail: anuncio a la lista ACHIRP (26-sep-2025); Canva: afiches del diseño WEBINAR ACHIRP"
   pendiente: []
 - slug: "2025-09-la-ia-sabe-lo"
   youtube_id: "XUEIkkQou1A"
@@ -158,10 +154,10 @@
   temas:
     - "vision-por-computador"
   resumen: "Aplicaciones actuales de la inteligencia artificial en forense digital: reidentificación de personas, análisis visual, verificación de hechos, filtrado de eventos y atribución de autoría."
-  bio: ""
+  bio: "Profesora en UTEC (Perú) y doctora por la Universidad de São Paulo. Investiga en IA, análisis visual y aprendizaje automático."
   modalidad: "online"
   estado: "publicada"
-  fuente: "miniatura del video; Gmail: anuncio a la lista ACHIRP (26-sep-2025)"
+  fuente: "miniatura del video; Gmail: anuncio a la lista ACHIRP (26-sep-2025); Canva: afiches del diseño WEBINAR ACHIRP"
   pendiente: []
 - slug: "2025-08-disenos-generativos-de-robots"
   youtube_id: "rOqdxwTsA6k"
@@ -177,15 +173,15 @@
     - "robotica"
     - "optimizacion"
   resumen: "Enfoques para el diseño generativo de robots que combinan algoritmos evolutivos y motivación intrínseca para obtener soluciones más diversas, eficientes y adaptativas."
-  bio: ""
+  bio: "PhD por la Universidad de Edimburgo (2015) y profesor de Robótica y Automatización en Edinburgh Napier University, con proyectos de la UE, DARPA y UKRI-EPSRC."
   modalidad: "online"
   estado: "publicada"
-  fuente: "miniatura del video; Gmail: boletín ACHIRP (27-ago-2025)"
+  fuente: "miniatura del video; Gmail: boletín ACHIRP (27-ago-2025); Canva: afiches del diseño WEBINAR ACHIRP"
   pendiente: []
 - slug: "2025-07-hidrocl-modelo-operativo-nacional"
   youtube_id: "4Z8H4ahISjQ"
   titulo: "HidroCL: Modelo Operativo Nacional para el Pronóstico de Corto Plazo de Caudales en Chile"
-  fecha: "2025-07-30"
+  fecha: "2025-07-30 17:00"
   duracion: "52:07"
   expositores:
     - nombre: "Jorge Arévalo"
@@ -195,14 +191,12 @@
   temas:
     - "medio-ambiente"
     - "series-de-tiempo"
-  resumen: ""
-  bio: ""
+  resumen: "HidroCL es un sistema operativo nacional que combina modelos de machine learning para pronosticar caudales de corto plazo en Chile, mejorando la gestión de riesgos hidrológicos con pronósticos precisos y confiables."
+  bio: "Profesor en la Universidad de Valparaíso y PhD en Hidrometeorología. Investiga modelación terrestre y pronóstico, ha desarrollado sistemas operacionales y participa en proyectos internacionales."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video; Gmail: correos de Eventbrite del 30-jul-2025"
-  pendiente:
-    - "resumen"
-    - "hora de la charla"
+  fuente: "descripción del video; Gmail: correos de Eventbrite del 30-jul-2025; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2025-06-inteligencia-artificial-para-el"
   youtube_id: "XrPlQgqmWPQ"
   titulo: "Inteligencia artificial para el bien común"
@@ -211,17 +205,16 @@
   expositores:
     - nombre: "Diego Arenas"
       grado: "PhD"
-      institucion: null
+      institucion: "DFKI, Alemania"
       foto: null
   temas:
     - "ia-y-sociedad"
   resumen: "Cómo la inteligencia artificial puede usarse para generar impacto social positivo. Con ejemplos reales y una mirada crítica, se abordan los mitos, oportunidades y desafíos de la IA orientada al bien común."
-  bio: ""
+  bio: "Ingeniero civil en computación (Universidad de Talca), máster en Ciencia de Datos (Edimburgo) y doctor en Computación (St Andrews). Investiga IA aplicada a la observación de la Tierra en el DFKI; voluntario de DataKind UK y mentor DSSGx."
   modalidad: "online"
   estado: "publicada"
-  fuente: "título del video; Gmail: boletín ACHIRP (28-jun-2025) y recordatorio de Eventbrite"
-  pendiente:
-    - "institución de Diego Arenas"
+  fuente: "título del video; Gmail: boletín ACHIRP (28-jun-2025) y recordatorio de Eventbrite; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2025-05-ia-multimodal-y-espacio-temporal"
   youtube_id: "CpZRwVGm6Fo"
   titulo: "IA multimodal y espacio-temporal: desde segmentación satelital hasta modelos de tráfico urbano"
@@ -235,13 +228,12 @@
   temas:
     - "vision-por-computador"
     - "series-de-tiempo"
-  resumen: ""
-  bio: ""
+  resumen: "Modelos que integran datos visuales, geográficos y temporales para resolver problemas complejos, con aplicaciones en agricultura de precisión, planificación urbana y fenómenos naturales: segmentación satelital, tráfico urbano e impacto sísmico."
+  bio: "Doctor en Ciencias de la Computación por la Pontificia Universidad Católica de Chile y académico de la Universidad Andrés Bello, con más de 50 publicaciones en aprendizaje automático y visión por computador."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2025-05-robusto-1-ia-vs-humanos"
   youtube_id: "pk0eSrZgSsA"
   titulo: "Robusto-1: IA vs. humanos al volante"
@@ -254,13 +246,12 @@
       foto: null
   temas:
     - "vision-por-computador"
-  resumen: ""
-  bio: ""
+  resumen: "Robusto-1 es un conjunto de datos para comparar la alineación cognitiva entre humanos y modelos de visión y lenguaje (VLMs) en conducción autónoma, con datos reales de Perú. Usando VQA y RSA, se muestra que la similitud varía según el tipo de pregunta, evidenciando brechas en el procesamiento contextual de los modelos."
+  bio: "Investigador en visión humana y artificial y CEO de Artificio. Con formación en neurociencia y robótica, ha trabajado en Harvard y MIT, y ha publicado en NeurIPS, CVPR e ICLR."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2025-03-ia-para-el-conteo"
   youtube_id: "wjBTPzgdRnc"
   titulo: "IA para el conteo automático de manatíes a partir de sus vocalizaciones"
@@ -274,13 +265,12 @@
   temas:
     - "medio-ambiente"
     - "audio"
-  resumen: ""
-  bio: ""
+  resumen: "IA para la identificación y el conteo de manatíes mediante análisis bioacústico. Una red neuronal detecta sus vocalizaciones con 96% de precisión y un método no supervisado las agrupa por individuo. La prueba se realizó en la costa caribeña de Costa Rica y Panamá."
+  bio: "Ingeniero en electrónica y máster en procesamiento digital de señales. Investigador en ciencia de datos en el CeNAT (Costa Rica), con intereses en reconocimiento de patrones e inteligencia artificial."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2024-10-sobre-la-cuantificacion-de"
   youtube_id: "cjiCkLx3Yqk"
   titulo: "Sobre la cuantificación de espacios perivasculares"
@@ -312,13 +302,12 @@
       foto: null
   temas:
     - "industria"
-  resumen: ""
-  bio: ""
+  resumen: "Panorámica de soluciones reales en diversos campos mediante inteligencia artificial aplicada a la ingeniería de sistemas y automática, destacando cómo el control inteligente mejora la eficiencia en vehículos autónomos, industria y agricultura de precisión."
+  bio: "Catedrática en la Facultad de Informática de la Universidad Complutense de Madrid."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2024-08-deteccion-de-anomalias-explicable"
   youtube_id: "986FJUBzoyI"
   titulo: "Detección de anomalías explicable en series de tiempo"
@@ -327,19 +316,18 @@
   expositores:
     - nombre: "Sara Cuellar"
       grado: "Dra."
-      institucion: null
+      institucion: "Universidad Mayor"
       foto: null
   temas:
     - "xai"
     - "series-de-tiempo"
     - "deteccion-de-anomalias"
   resumen: "Una metodología que combina machine learning y análisis de series temporales para detectar anomalías de forma explicable, aplicada en dominios como la detección de exoplanetas y la telemetría de naves espaciales."
-  bio: ""
+  bio: "Doctora en Ingeniería Eléctrica por la Pontificia Universidad Católica de Valparaíso e investigadora postdoctoral del Centro Multidisciplinario de Física de la Universidad Mayor."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video; Gmail: anuncio a ic-chile (20-ago-2024)"
-  pendiente:
-    - "institución de Sara Cuellar"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile (20-ago-2024); Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2024-07-biomarcadores-cuantitativos-por-imagenes"
   youtube_id: "L4nhiTChVvg"
   titulo: "Biomarcadores Cuantitativos por Imágenes: Del laboratorio a la Práctica Clínica"
@@ -352,13 +340,12 @@
       foto: null
   temas:
     - "imagenes-medicas"
-  resumen: ""
-  bio: ""
+  resumen: "La validación clínica de biomarcadores por imágenes es lenta y costosa por la regulación médica, la necesidad de validación rigurosa y la integración de sistemas. Se revisan los conceptos y etapas del desarrollo de biomarcadores no invasivos, desde una perspectiva de ingeniería."
+  bio: "Docente del Magíster en Ciencia de Datos para la Innovación de la Universidad de Concepción. Doctor en Ciencias de la Ingeniería e ingeniero civil de industrias por la Pontificia Universidad Católica de Chile."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2024-07-optimizacion-guiada-por-datos"
   youtube_id: "A8xVxROZad8"
   titulo: "Optimización Guiada por Datos para Sistemas de Distribución de Agua"
@@ -371,13 +358,12 @@
       foto: null
   temas:
     - "optimizacion"
-  resumen: ""
-  bio: ""
+  resumen: "Uso de modelos matemáticos y métodos evolutivos, integrados con técnicas de optimización guiadas por datos, para mejorar la eficiencia y sostenibilidad de los sistemas de distribución de agua."
+  bio: "Director del Departamento de Ciencias de la Computación de la Universidad de Talca, doctor en Sistemas de Ingeniería y magíster en Gestión de Operaciones."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video; Gmail: anuncio a ic-chile (28-jun-2024)"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile (28-jun-2024); Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2024-05-inteligencia-artificial-al-servicio"
   youtube_id: "IbKzQ_3mHQ8"
   titulo: "Inteligencia Artificial al Servicio de los Algoritmos de Optimización"
@@ -390,13 +376,12 @@
       foto: null
   temas:
     - "optimizacion"
-  resumen: ""
-  bio: ""
+  resumen: "Algoritmos de IA usados para apoyar frameworks de optimización en problemas variados, como el diseño de redes de sistemas de bicicletas públicas o la generación de tratamientos de radioterapia de intensidad modulada para el cáncer."
+  bio: "Académico de la Pontificia Universidad Católica de Valparaíso y doctor en Ciencias de la Ingeniería por la Universidad de Auckland (Nueva Zelanda)."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video; Gmail: anuncio a spc-l (24-may-2024)"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Gmail: anuncio a spc-l (24-may-2024); Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2024-04-inteligencia-artificial-aplicada-a"
   youtube_id: "D975ihzYdH8"
   titulo: "Inteligencia artificial aplicada a la bioinformática, inmunología y acuicultura"
@@ -410,13 +395,12 @@
   temas:
     - "salud"
     - "ciencia-de-datos"
-  resumen: ""
-  bio: ""
+  resumen: "Desarrollo de nuevos algoritmos e implementación de herramientas de inteligencia artificial para biología computacional, con aplicaciones en bioinformática, inmunología y acuicultura."
+  bio: "Ingeniera en Bioinformática y doctora en Ciencias de la Computación. Directora del Magíster en Data Science de la Universidad San Sebastián."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video; Gmail: anuncio a ic-chile (18-abr-2024)"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile (18-abr-2024); Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2024-03-analitica-textual-impacto-tangible"
   youtube_id: "uRIa8ZsjwlY"
   titulo: "Analítica textual: impacto tangible en aplicaciones del mundo real"
@@ -429,13 +413,12 @@
       foto: null
   temas:
     - "nlp"
-  resumen: ""
-  bio: ""
+  resumen: "El impacto de la inteligencia artificial en la lucha contra el crimen: clasificación de denuncias ciudadanas, análisis de patrones delictivos y algoritmos predictivos, además de aplicaciones de la analítica textual en medicina y derecho."
+  bio: "Académica de la Universidad de los Andes (Chile) y presidenta del capítulo chileno de la IEEE Computational Intelligence Society."
   modalidad: "online"
   estado: "publicada"
-  fuente: "descripción del video; Gmail: anuncio a ic-chile (18-mar-2024)"
-  pendiente:
-    - "resumen"
+  fuente: "descripción del video; Gmail: anuncio a ic-chile (18-mar-2024); Canva: afiches del diseño WEBINAR ACHIRP"
+  pendiente: []
 - slug: "2023-11-inteligencia-artificial-para-una"
   youtube_id: "nZXL8_Ow-bk"
   titulo: "Inteligencia Artificial para una Movilidad Inteligente, Sostenible y Segura"
@@ -492,7 +475,7 @@
       grado: "Dr."
       institucion: "Universidad Adolfo Ibáñez"
       foto: null
-  fuente: "Gmail: anuncio a ic-chile (25-sep-2023) y recordatorios de Eventbrite"
+  fuente: "Gmail: anuncio a ic-chile (25-sep-2023) y recordatorios de Eventbrite; Canva: afiches del diseño WEBINAR ACHIRP"
   pendiente:
     - "confirmar si existe grabación"
 - youtube_id: null
@@ -512,7 +495,7 @@
       grado: "Dra."
       institucion: "Universidad de Santiago de Chile"
       foto: null
-  fuente: "Gmail: anuncios ACHIRP (23 y 31-ago-2023) y recordatorios de Eventbrite"
+  fuente: "Gmail: anuncios ACHIRP (23 y 31-ago-2023) y recordatorios de Eventbrite; Canva: afiches del diseño WEBINAR ACHIRP"
   pendiente:
     - "resumen"
     - "confirmar si existe grabación"
@@ -533,7 +516,7 @@
       grado: "Dr."
       institucion: "University of Surrey"
       foto: null
-  fuente: "Gmail: anuncios ACHIRP (25-jul-2023), coordinación con el expositor y recordatorios de Eventbrite"
+  fuente: "Gmail: anuncios ACHIRP (25-jul-2023), coordinación con el expositor y recordatorios de Eventbrite; Canva: afiches del diseño WEBINAR ACHIRP"
   pendiente:
     - "resumen"
     - "confirmar si existe grabación"

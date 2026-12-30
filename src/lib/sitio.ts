@@ -75,3 +75,4 @@ export function cifras(charlas: Charla[]) {
 
 export const CANAL_YOUTUBE = 'https://www.youtube.com/playlist?list=PLgs8BDzNbv636IXTzlDFnt72bMyl0SV--';
 export const CORREO = 'info@achirp.org';
+export const LINKEDIN = 'https://www.linkedin.com/company/84805917/';

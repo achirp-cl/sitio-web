@@ -1,5 +1,5 @@
 ---
-import { url, CANAL_YOUTUBE, CORREO } from '../lib/sitio';
+import { url, CANAL_YOUTUBE, CORREO, LINKEDIN } from '../lib/sitio';
 const anio = new Date().getFullYear();
 ---
 <footer class="pie">
@@ -23,6 +23,7 @@ const anio = new Date().getFullYear();
       <ul>
         <li><a href={`mailto:${CORREO}`}>{CORREO}</a></li>
         <li><a href={CANAL_YOUTUBE} rel="noopener">Charlas en YouTube</a></li>
+        <li><a href={LINKEDIN} rel="noopener">ACHIRP en LinkedIn</a></li>
       </ul>
       <a class="iapr" href="https://iapr.org" rel="noopener" aria-label="International Association for Pattern Recognition">
         <img src={url('/img/logos/iapr.png')} alt="IAPR" width="96" height="40" loading="lazy" />
