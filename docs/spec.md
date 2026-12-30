@@ -82,6 +82,8 @@ Cada dato agregado registra su origen en el campo `fuente` de `charlas.yaml`.
 6. El repositorio mezcla material de cursos.
 
 ---
+- **icprs.org:** sitio oficial de la conferencia ICPRS. De su sección "Previous" salen las ediciones anteriores (desde CCPR 2014 en Talca) con sus enlaces, cargadas en `src/data/icprs.yaml`. Revisado el 30-dic-2026; la edición vigente es ICPRS-27, del 8 al 11 de marzo de 2027 en Talence (Burdeos).
+- **iapr.org (membresía y Governing Board):** explica que la IAPR es una asociación de sociedades, una por país, y que las personas participan a través de la sociedad de su país; ACHIRP figura como la sociedad de Chile. Base del texto "Parte de la IAPR" en Quiénes somos y del beneficio IAPR en Hazte socio.
 
 ## 3. Arquitectura objetivo (TO-BE)
 
@@ -361,6 +363,7 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 3. Datos de expositores: **desde las descripciones de YouTube** (extracción inicial hecha).
 4. Alcance: **rediseño completo**, visual y de mensaje.
 5. Diseño visual: **propuesta A** (clara, colores del logo).
+6. **ICPRS** tiene página propia (`/icprs`), entrada en el menú y una franja en la portada con la próxima edición: es la conferencia estrella de ACHIRP.
 
 ### Pendientes
 1. Página en inglés: sí o no (recomendado: una página breve).
@@ -374,5 +377,5 @@ El sitio actual describe la asociación (objetivos, beneficios) con textos de 20
 | 0.1 | 30-dic-2026 | Primer borrador a partir de la revisión del repositorio y de la lista de YouTube. |
 | 0.3 | 30-dic-2026 | Organización `achirp-cl` creada. Revisión del repositorio actual y decisión recomendada de repositorio nuevo público con historial limpio. |
 | 0.4 | 30-dic-2026 | Repositorio `achirp-cl/sitio-web` creado. Esqueleto Astro, 48 charlas, páginas, sincronización y workflows en la rama `rediseno-astro`. Dos propuestas visuales (A clara, B oscura) seleccionables con `?propuesta=a|b`. |
-| 0.5 | 30-dic-2026 | 51 charlas con datos de Gmail y Canva (11 con algún dato pendiente); fuentes de contenido (sección 2.5). GitHub Actions no asignó servidor ni en `achirp-cl` ni en el repositorio actual, así que la vista previa se revisó como página privada de Claude (compilación con `PUBLIC_ARTEFACTO=true`). César eligió la propuesta A. |
+| 0.5 | 30-dic-2026 | 51 charlas con datos de Gmail y Canva (11 con algún dato pendiente); fuentes de contenido (sección 2.5). GitHub Actions no asignó servidor ni en `achirp-cl` ni en el repositorio actual, así que la vista previa se revisó como página privada de Claude (compilación con `PUBLIC_ARTEFACTO=true`). César eligió la propuesta A. Nueva página ICPRS con todas sus ediciones y texto sobre la pertenencia a la IAPR. |
 | 0.2 | 30-dic-2026 | Decisiones de César: Astro, organización GitHub, datos desde YouTube, rediseño completo. Nueva sección 7 (mensaje, marca y diseño), tabla de responsabilidades (9b) e inventario de charlas con expositores. |

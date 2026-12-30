@@ -1,0 +1,76 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { ahoraChile, rangoFechas } from '../lib/sitio';
+const ediciones = (await getCollection('icprs')).map((e) => e.data).sort((a, b) => b.inicio.localeCompare(a.inicio));
+const hoy = ahoraChile().slice(0, 10);
+const actual = ediciones.find((e) => e.fin >= hoy);
+const anteriores = ediciones.filter((e) => e !== actual);
+const enChile = anteriores.filter((e) => e.pais === 'Chile').length;
+---
+<Base titulo="ICPRS" descripcion="ICPRS, la International Conference on Pattern Recognition Systems, es la conferencia internacional que organiza ACHIRP con el aval de la IAPR.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Nuestra conferencia</span>
+      <h1>ICPRS</h1>
+      <p class="entrada">La International Conference on Pattern Recognition Systems es el evento más importante que organiza ACHIRP. Reúne cada edición a investigadoras e investigadores de reconocimiento de patrones e inteligencia artificial, en Chile, Europa y Latinoamérica.</p>
+    </div>
+  </header>
+
+  {actual && (
+    <section class="seccion">
+      <div class="contenedor actual">
+        <div>
+          <span class="antetitulo">Próxima edición</span>
+          <h2>{actual.nombre}: {actual.ciudad}, {actual.pais}</h2>
+          {actual.edicion && <p class="edicion">{actual.edicion}</p>}
+          <dl class="datos">
+            <div><dt>Fechas</dt><dd>{rangoFechas(actual.inicio, actual.fin)}</dd></div>
+            {actual.sede && <div><dt>Sede</dt><dd>{actual.sede}</dd></div>}
+            <div><dt>Modalidad</dt><dd>Presencial</dd></div>
+            <div><dt>Respaldo</dt><dd>Con el aval de la IAPR. Las actas se publican con IEEE.</dd></div>
+          </dl>
+          <div class="acciones">
+            <a class="boton" href={actual.enlace} rel="noopener">Ir al sitio de la conferencia</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="seccion seccion--suave">
+    <div class="contenedor">
+      <h2>Ediciones anteriores</h2>
+      <p class="entrada-corta">{anteriores.length} ediciones desde 2014, {enChile} de ellas en Chile. La primera, en Talca, se llamó CCPR.</p>
+      <ol class="linea">
+        {anteriores.map((e) => (
+          <li>
+            <a href={e.enlace} rel="noopener">
+              <span class="anio">{e.inicio.slice(0, 4)}</span>
+              <span class="nombre">{e.nombre}</span>
+              <span class="lugar">{e.ciudad}, {e.pais}</span>
+              <span class="fechas">{rangoFechas(e.inicio, e.fin, true)}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+      <p class="nota">Los enlaces llevan al sitio de cada edición. Algunos sitios antiguos pueden no estar disponibles.</p>
+    </div>
+  </section>
+</Base>
+<style>
+  .actual { display: grid; gap: 2rem; }
+  .edicion { color: var(--texto-2); margin: -.25rem 0 1.25rem; }
+  .datos { display: grid; gap: .9rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); margin: 0 0 1.75rem; }
+  .datos dt { font-size: .8rem; font-weight: 700; color: var(--acento); text-transform: uppercase; letter-spacing: .08em; }
+  .datos dd { margin: .2rem 0 0; font-weight: 600; }
+  .entrada-corta { color: var(--texto-2); margin: 0 0 1.5rem; }
+  .linea { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+  .linea a { display: grid; grid-template-columns: auto 1fr; gap: .1rem .9rem; align-items: baseline; padding: 1rem 1.15rem; background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); color: inherit; text-decoration: none; transition: border-color .15s ease; }
+  .linea a:hover { border-color: var(--acento); }
+  .anio { grid-row: span 3; font-size: 1.6rem; font-weight: 750; color: var(--primario); line-height: 1; }
+  .nombre { font-weight: 700; }
+  .lugar { color: var(--texto-2); }
+  .fechas { font-size: .85rem; color: var(--texto-3); }
+  .nota { font-size: .85rem; color: var(--texto-3); margin-top: 1.25rem; }
+</style>

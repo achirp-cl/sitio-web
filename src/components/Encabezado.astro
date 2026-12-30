@@ -3,6 +3,7 @@ import { url } from '../lib/sitio';
 const actual = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
 const enlaces = [
   { ruta: '/charlas', texto: 'Charlas' },
+  { ruta: '/icprs', texto: 'ICPRS' },
   { ruta: '/eventos', texto: 'Eventos' },
   { ruta: '/quienes-somos', texto: 'Quiénes somos' },
   { ruta: '/contacto', texto: 'Contacto' },

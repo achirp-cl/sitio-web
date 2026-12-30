@@ -82,4 +82,18 @@ const eventos = defineCollection({
   }),
 });
 
-export const collections = { charlas, directiva, eventos };
+const icprs = defineCollection({
+  loader: file('src/data/icprs.yaml'),
+  schema: z.object({
+    nombre: z.string(),
+    edicion: z.string().optional(),
+    inicio: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    fin: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    ciudad: z.string(),
+    pais: z.string(),
+    sede: z.string().optional(),
+    enlace: z.url(),
+  }),
+});
+
+export const collections = { charlas, directiva, eventos, icprs };

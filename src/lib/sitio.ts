@@ -80,3 +80,12 @@ export const CORREO = 'info@achirp.org';
  * imágenes remotas ni reproductor incrustado (no se permiten ahí). */
 export const ARTEFACTO = import.meta.env.PUBLIC_ARTEFACTO === 'true';
 export const LINKEDIN = 'https://www.linkedin.com/company/84805917/';
+
+/** "2027-03-08", "2027-03-11" → "8 al 11 de marzo de 2027" */
+export function rangoFechas(inicio: string, fin: string, corto = false): string {
+  const [a1, m1, d1] = inicio.split('-').map(Number);
+  const [a2, m2, d2] = fin.split('-').map(Number);
+  const M = corto ? MESES_CORTOS : MESES;
+  if (a1 === a2 && m1 === m2) return corto ? `${d1}–${d2} ${M[m1 - 1]} ${a1}` : `${d1} al ${d2} de ${M[m1 - 1]} de ${a1}`;
+  return corto ? `${d1} ${M[m1 - 1]}–${d2} ${M[m2 - 1]} ${a2}` : `${d1} de ${M[m1 - 1]} al ${d2} de ${M[m2 - 1]} de ${a2}`;
+}

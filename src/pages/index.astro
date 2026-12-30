@@ -1,9 +1,10 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Patron from '../components/Patron.astro';
 import TarjetaCharla from '../components/TarjetaCharla.astro';
 import Reproductor from '../components/Reproductor.astro';
-import { charlasOrdenadas, cifras, url, ahoraChile, fechaLarga, nombreExpositor, CANAL_YOUTUBE, CORREO } from '../lib/sitio';
+import { charlasOrdenadas, cifras, url, ahoraChile, fechaLarga, nombreExpositor, rangoFechas, CANAL_YOUTUBE, CORREO } from '../lib/sitio';
 import { TEMAS } from '../content.config';
 
 const charlas = await charlasOrdenadas();
@@ -12,6 +13,7 @@ const proxima = charlas.filter((c) => c.estado === 'programada' && (c.fecha ?? '
 const destacada = proxima ?? charlas.find((c) => c.youtube_id);
 const recientes = charlas.filter((c) => c !== destacada && c.estado !== 'programada').slice(0, 6);
 const n = cifras(charlas);
+const icprs = (await getCollection('icprs')).map((e) => e.data).filter((e) => e.fin >= ahora.slice(0, 10)).sort((a, b) => a.inicio.localeCompare(b.inicio))[0];
 const conteoTemas = Object.entries(
   charlas.flatMap((c) => c.temas).reduce<Record<string, number>>((a, t) => ((a[t] = (a[t] ?? 0) + 1), a), {}),
 ).sort((a, b) => b[1] - a[1]).slice(0, 10) as [keyof typeof TEMAS, number][];
@@ -39,6 +41,22 @@ const conteoTemas = Object.entries(
       </dl>
     </div>
   </section>
+
+  {icprs && (
+    <section class="banda-icprs">
+      <div class="contenedor banda-fila">
+        <div>
+          <span class="antetitulo">Nuestra conferencia</span>
+          <h2>{icprs.nombre} · {icprs.ciudad}, {icprs.pais}</h2>
+          <p>{rangoFechas(icprs.inicio, icprs.fin)}{icprs.sede && <> · {icprs.sede}</>}</p>
+        </div>
+        <div class="acciones">
+          <a class="boton" href={icprs.enlace} rel="noopener">Sitio de la conferencia</a>
+          <a class="boton boton--secundario" href={url('/icprs')}>Ediciones anteriores</a>
+        </div>
+      </div>
+    </section>
+  )}
 
   {destacada && (
     <section class="seccion">
@@ -89,8 +107,13 @@ const conteoTemas = Object.entries(
         </div>
         <div class="tarjeta-simple">
           <h3>Red internacional</h3>
-          <p>Somos la sociedad chilena ante la International Association for Pattern Recognition (IAPR) y participamos en la organización de CIARP e ICPRS.</p>
+          <p>Somos la sociedad que representa a Chile en la International Association for Pattern Recognition (IAPR), que reúne a sociedades científicas de todo el mundo. También integramos la organización de CIARP.</p>
           <a href={url('/quienes-somos')}>Conocer la asociación</a>
+        </div>
+        <div class="tarjeta-simple">
+          <h3>Conferencia ICPRS</h3>
+          <p>Organizamos la International Conference on Pattern Recognition Systems, con el aval de la IAPR y actas en IEEE. Se ha realizado en Chile, Europa y Latinoamérica desde 2016.</p>
+          <a href={url('/icprs')}>Conocer ICPRS</a>
         </div>
         <div class="tarjeta-simple">
           <h3>Apoyo a eventos</h3>
@@ -134,6 +157,13 @@ const conteoTemas = Object.entries(
   .titular-seccion a { font-weight: 600; text-decoration: none; }
   .temas { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 2rem 0 0; }
   .temas span { color: var(--texto-3); margin-left: .2rem; }
+  .banda-icprs { background: var(--primario); color: var(--primario-texto); padding-block: 2rem; }
+  .banda-icprs h2 { color: inherit; margin: 0 0 .3rem; font-size: clamp(1.4rem, 3vw, 1.9rem); }
+  .banda-icprs p { margin: 0; opacity: .9; }
+  .banda-icprs .antetitulo { color: inherit; opacity: .8; }
+  .banda-fila { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; }
+  .banda-icprs .boton { background: #fff; color: var(--indigo); border-color: #fff; }
+  .banda-icprs .boton--secundario { background: transparent; color: #fff; border-color: rgb(255 255 255 / 55%); }
   .pilares { margin-top: 1.5rem; }
   .pilares a { font-weight: 600; }
   .llamado { display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; background: var(--primario); color: var(--primario-texto); padding: clamp(2rem, 5vw, 3rem); border-radius: calc(var(--radio) * 1.5); }
