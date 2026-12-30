@@ -1,6 +1,7 @@
 ---
 import { url } from '../lib/sitio';
 const actual = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
+const enIngles = actual.startsWith('/en');
 const enlaces = [
   { ruta: '/charlas', texto: 'Charlas' },
   { ruta: '/icprs', texto: 'ICPRS' },
@@ -24,7 +25,11 @@ const enlaces = [
         {enlaces.map((e) => (
           <li><a href={url(e.ruta)} aria-current={actual.startsWith(e.ruta) ? 'page' : undefined}>{e.texto}</a></li>
         ))}
-        <li><a class="boton boton--chico" href={url('/socios')}>Hazte socio</a></li>
+        <li><a class="boton boton--chico" href={url('/socios')}>{enIngles ? 'Join ACHIRP' : 'Hazte socio'}</a></li>
+        <li class="idiomas" aria-label="Idioma / Language">
+          <a href={url('/')} lang="es" aria-current={!enIngles ? 'true' : undefined}>ES</a>
+          <a href={url('/en/')} lang="en" aria-current={enIngles ? 'true' : undefined}>EN</a>
+        </li>
         <li>
           <button class="modo" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro u oscuro">
             <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg>
@@ -71,4 +76,7 @@ const enlaces = [
     ul li { padding: .6rem 0; border-bottom: 1px solid var(--borde); }
     ul li:last-child { border: 0; }
   }
+  .idiomas { display: flex; gap: .15rem; border: 1px solid var(--borde); border-radius: 999px; padding: .15rem; }
+  .idiomas a { padding: .3rem .6rem; border-radius: 999px; font-size: .8rem; font-weight: 700; text-decoration: none; color: var(--texto-2); }
+  .idiomas a[aria-current='true'] { background: var(--primario); color: var(--primario-texto); }
 </style>
