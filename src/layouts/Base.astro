@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+import Encabezado from '../components/Encabezado.astro';
+import Pie from '../components/Pie.astro';
+import { url } from '../lib/sitio';
+
+interface Props { titulo?: string; descripcion?: string; imagen?: string; idioma?: string }
+const {
+  titulo,
+  descripcion = 'Comunidad chilena de reconocimiento de patrones e inteligencia artificial: charlas abiertas, red internacional y eventos con la IAPR.',
+  imagen = url('/img/og.png'),
+  idioma = 'es',
+} = Astro.props;
+const tituloCompleto = titulo ? `${titulo} · ACHIRP` : 'ACHIRP · Asociación Chilena de Reconocimiento de Patrones';
+const canonica = new URL(Astro.url.pathname, Astro.site);
+const imagenAbs = new URL(imagen, Astro.site);
+---
+<!doctype html>
+<html lang={idioma}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={canonica} />
+    <link rel="icon" type="image/png" href={url('/favicon.png')} />
+    <link rel="sitemap" href={url('/sitemap.xml')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ACHIRP" />
+    <meta property="og:title" content={tituloCompleto} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={canonica} />
+    <meta property="og:image" content={imagenAbs} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#29245c" />
+    <script is:inline>
+      // Propuesta visual: ?propuesta=b (solo para revisar el diseño); modo claro/oscuro recordado.
+      (() => {
+        const r = document.documentElement;
+        const p = new URLSearchParams(location.search).get('propuesta') || sessionStorage.getItem('propuesta');
+        if (p === 'a' || p === 'b') { r.dataset.propuesta = p; sessionStorage.setItem('propuesta', p); }
+        const m = localStorage.getItem('modo') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro');
+        r.dataset.modo = m;
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <Encabezado />
+    <main id="contenido">
+      <slot />
+    </main>
+    <Pie />
+  </body>
+</html>

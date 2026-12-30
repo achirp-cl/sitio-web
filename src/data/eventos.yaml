@@ -1,0 +1,49 @@
+# Eventos. Solo se muestran los que tienen publico: true (decisión de la directiva).
+- slug: asamblea-2027
+  titulo: "Asamblea ACHIRP 2027"
+  fecha: "2027-01-14"
+  lugar: "Por confirmar"
+  tipo: asamblea
+  descripcion: "Asamblea anual de socias y socios."
+  enlace: null
+  publico: false
+- slug: icprs-2022
+  titulo: "ICPRS 2022, Saint-Étienne (Francia)"
+  fecha: "2022-06-07"
+  lugar: "Saint-Étienne, Francia"
+  tipo: congreso
+  descripcion: "International Conference on Pattern Recognition Systems, patrocinada por la IAPR."
+  enlace: null
+  publico: true
+- slug: icprs-2021
+  titulo: "ICPRS 2021, Curicó (Chile)"
+  fecha: "2021-07-01"
+  lugar: "Curicó, Chile"
+  tipo: congreso
+  descripcion: "International Conference on Pattern Recognition Systems, patrocinada por la IAPR."
+  enlace: null
+  publico: true
+- slug: icprs-2019
+  titulo: "ICPRS 2019, Tours (Francia)"
+  fecha: "2019-07-08"
+  lugar: "Tours, Francia"
+  tipo: congreso
+  descripcion: "International Conference on Pattern Recognition Systems."
+  enlace: null
+  publico: true
+- slug: icprs-2018
+  titulo: "ICPRS 2018, Valparaíso (Chile)"
+  fecha: "2018-05-22"
+  lugar: "Valparaíso, Chile"
+  tipo: congreso
+  descripcion: "International Conference on Pattern Recognition Systems."
+  enlace: null
+  publico: true
+- slug: icprs-2017
+  titulo: "ICPRS 2017, Madrid (España)"
+  fecha: "2017-07-11"
+  lugar: "Madrid, España"
+  tipo: congreso
+  descripcion: "International Conference on Pattern Recognition Systems."
+  enlace: null
+  publico: true

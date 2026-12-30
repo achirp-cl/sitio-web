@@ -1,0 +1,76 @@
+---
+import Base from '../../layouts/Base.astro';
+import Reproductor from '../../components/Reproductor.astro';
+import { charlasOrdenadas, url, fechaLarga, nombreExpositor, miniatura, expositoresTexto, type Charla } from '../../lib/sitio';
+import { TEMAS } from '../../content.config';
+
+export async function getStaticPaths() {
+  const charlas = await charlasOrdenadas();
+  return charlas.map((c, i) => ({ params: { slug: c.slug }, props: { c, anterior: charlas[i + 1], siguiente: charlas[i - 1] } }));
+}
+interface Props { c: Charla; anterior?: Charla; siguiente?: Charla }
+const { c, anterior, siguiente } = Astro.props;
+const descripcion = c.resumen ? c.resumen.slice(0, 155).replace(/\s+\S*$/, '') + '…' : `Charla ACHIRP de ${expositoresTexto(c)}.`;
+---
+<Base titulo={c.titulo} descripcion={descripcion} imagen={c.youtube_id ? miniatura(c.youtube_id, 'hq') : undefined}>
+  <article class="seccion">
+    <div class="contenedor">
+      <nav class="migas" aria-label="Ruta"><a href={url('/charlas')}>← Todas las charlas</a></nav>
+      <div class="rejilla-charla">
+        <div class="principal">
+          {c.youtube_id ? <Reproductor id={c.youtube_id} titulo={c.titulo} /> : (
+            <div class="sin-video"><p>{c.estado === 'programada' ? 'Esta charla aún no se realiza.' : 'Esta charla no tiene grabación publicada.'}</p></div>
+          )}
+          <p class="meta">{fechaLarga(c.fecha)}{c.duracion && <> · {c.duracion}</>} · {c.modalidad === 'online' ? 'En línea' : c.modalidad === 'presencial' ? 'Presencial' : 'Híbrida'}</p>
+          <h1>{c.titulo}</h1>
+          {c.temas.length > 0 && (
+            <ul class="temas">{c.temas.map((t) => <li><a class="etiqueta" href={url(`/charlas?tema=${t}`)}>{TEMAS[t]}</a></li>)}</ul>
+          )}
+          {c.resumen && (<section class="prosa"><h2>Resumen</h2>{c.resumen.split(/\n+/).map((p) => <p>{p}</p>)}</section>)}
+          {c.youtube_id && <p><a href={`https://www.youtube.com/watch?v=${c.youtube_id}`} rel="noopener">Ver en YouTube</a></p>}
+        </div>
+        <aside class="lateral" aria-label="Expositores">
+          <h2>{c.expositores.length > 1 ? 'Expositores' : 'Expositor'}</h2>
+          {c.expositores.length === 0 && <p>Por confirmar.</p>}
+          {c.expositores.map((e) => (
+            <div class="persona">
+              {e.foto ? <img src={url(e.foto)} alt="" width="72" height="72" loading="lazy" /> : <span class="inicial" aria-hidden="true">{e.nombre[0]}</span>}
+              <div>
+                <p class="nombre">{nombreExpositor(e)}</p>
+                {e.institucion && <p class="inst">{e.institucion}</p>}
+              </div>
+            </div>
+          ))}
+          {c.bio && <p class="bio">{c.bio}</p>}
+        </aside>
+      </div>
+      <nav class="vecinos" aria-label="Otras charlas">
+        {anterior ? <a href={url(`/charlas/${anterior.slug}`)}><small>Anterior</small>{anterior.titulo}</a> : <span />}
+        {siguiente && <a class="der" href={url(`/charlas/${siguiente.slug}`)}><small>Siguiente</small>{siguiente.titulo}</a>}
+      </nav>
+    </div>
+  </article>
+</Base>
+<style>
+  .migas { margin-bottom: 1.5rem; }
+  .migas a { text-decoration: none; font-weight: 600; }
+  .rejilla-charla { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 3rem; }
+  @media (max-width: 900px) { .rejilla-charla { grid-template-columns: 1fr; } }
+  .meta { color: var(--texto-3); margin: 1.2rem 0 .4rem; font-size: .95rem; }
+  h1 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); }
+  .prosa h2 { font-size: 1.2rem; margin-top: 1.5rem; }
+  .temas { list-style: none; display: flex; gap: .5rem; flex-wrap: wrap; padding: 0; }
+  .sin-video { aspect-ratio: 16 / 9; display: grid; place-items: center; background: var(--fondo-suave); border-radius: var(--radio); border: 1px dashed var(--borde); color: var(--texto-3); }
+  .lateral { background: var(--fondo-suave); border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.5rem; align-self: start; position: sticky; top: 90px; }
+  .lateral h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--texto-3); }
+  .persona { display: flex; gap: .9rem; align-items: center; margin-bottom: 1rem; }
+  .persona img, .inicial { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; background: var(--superficie); }
+  .inicial { display: grid; place-items: center; font-weight: 700; font-size: 1.6rem; color: var(--acento); border: 1px solid var(--borde); }
+  .nombre { font-weight: 650; margin: 0; }
+  .inst { margin: 0; color: var(--texto-3); font-size: .9rem; }
+  .bio { font-size: .92rem; color: var(--texto-2); }
+  .vecinos { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--borde); }
+  .vecinos a { max-width: 45%; text-decoration: none; font-weight: 600; color: var(--texto); }
+  .vecinos small { display: block; color: var(--texto-3); font-weight: 500; }
+  .vecinos .der { text-align: right; }
+</style>

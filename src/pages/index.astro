@@ -1,0 +1,145 @@
+---
+import Base from '../layouts/Base.astro';
+import Patron from '../components/Patron.astro';
+import TarjetaCharla from '../components/TarjetaCharla.astro';
+import Reproductor from '../components/Reproductor.astro';
+import { charlasOrdenadas, cifras, url, ahoraChile, fechaLarga, nombreExpositor, CANAL_YOUTUBE, CORREO } from '../lib/sitio';
+import { TEMAS } from '../content.config';
+
+const charlas = await charlasOrdenadas();
+const ahora = ahoraChile();
+const proxima = charlas.filter((c) => c.estado === 'programada' && (c.fecha ?? '') >= ahora.slice(0, 10)).at(-1);
+const destacada = proxima ?? charlas.find((c) => c.youtube_id);
+const recientes = charlas.filter((c) => c !== destacada && c.estado !== 'programada').slice(0, 6);
+const n = cifras(charlas);
+const conteoTemas = Object.entries(
+  charlas.flatMap((c) => c.temas).reduce<Record<string, number>>((a, t) => ((a[t] = (a[t] ?? 0) + 1), a), {}),
+).sort((a, b) => b[1] - a[1]).slice(0, 10) as [keyof typeof TEMAS, number][];
+---
+<Base>
+  <section class="heroe">
+    <div class="contenedor heroe-rejilla">
+      <div>
+        <span class="antetitulo">Asociación Chilena de Reconocimiento de Patrones</span>
+        <h1>La comunidad chilena de reconocimiento de patrones e inteligencia artificial</h1>
+        <p class="entrada">Charlas abiertas cada mes, una red de investigadores en Chile y el mundo, y eventos internacionales junto a la IAPR.</p>
+        <div class="acciones">
+          <a class="boton" href={url('/charlas')}>Ver las {n.charlas} charlas</a>
+          <a class="boton boton--secundario" href={url('/socios')}>Hazte socio</a>
+        </div>
+      </div>
+      <Patron clase="heroe-patron" />
+    </div>
+    <div class="contenedor">
+      <dl class="cifras">
+        <div><dt>charlas abiertas</dt><dd>{n.charlas}</dd></div>
+        <div><dt>horas de contenido</dt><dd>{n.horas}</dd></div>
+        <div><dt>instituciones expositoras</dt><dd>{n.instituciones}+</dd></div>
+        <div><dt>webinars desde</dt><dd>{n.desde}</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  {destacada && (
+    <section class="seccion">
+      <div class="contenedor destacada">
+        <div>
+          <span class="antetitulo">{proxima ? 'Próxima charla' : 'Última charla'}</span>
+          <h2>{destacada.titulo}</h2>
+          <p class="quien">{destacada.expositores.map(nombreExpositor).join(' y ')}</p>
+          <p class="donde">{[...new Set(destacada.expositores.map((e) => e.institucion).filter(Boolean))].join(' · ')}</p>
+          <p class="cuando">{fechaLarga(destacada.fecha)}</p>
+          <div class="acciones">
+            <a class="boton" href={url(`/charlas/${destacada.slug}`)}>{proxima ? 'Ver detalles' : 'Ver la charla'}</a>
+            <a class="boton boton--secundario" href={CANAL_YOUTUBE} rel="noopener">Todas en YouTube</a>
+          </div>
+        </div>
+        {destacada.youtube_id && <Reproductor id={destacada.youtube_id} titulo={destacada.titulo} />}
+      </div>
+    </section>
+  )}
+
+  <section class="seccion seccion--suave">
+    <div class="contenedor">
+      <div class="titular-seccion">
+        <div>
+          <span class="antetitulo">Webinars ACHIRP</span>
+          <h2>Charlas recientes</h2>
+        </div>
+        <a href={url('/charlas')}>Ver todas →</a>
+      </div>
+      <div class="rejilla">
+        {recientes.map((c) => <TarjetaCharla charla={c} />)}
+      </div>
+      <ul class="temas" aria-label="Temas frecuentes">
+        {conteoTemas.map(([t, k]) => <li><a class="etiqueta" href={url(`/charlas?tema=${t}`)}>{TEMAS[t]} <span>{k}</span></a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <span class="antetitulo">Qué hacemos</span>
+      <h2>Ciencia abierta, red y eventos</h2>
+      <div class="rejilla pilares">
+        <div class="tarjeta-simple">
+          <h3>Charlas abiertas</h3>
+          <p>Un webinar al mes, gratuito y en español, con investigadoras e investigadores de Chile, Iberoamérica y Europa. Todas quedan grabadas.</p>
+          <a href={url('/charlas')}>Explorar las charlas</a>
+        </div>
+        <div class="tarjeta-simple">
+          <h3>Red internacional</h3>
+          <p>Somos la sociedad chilena ante la International Association for Pattern Recognition (IAPR) y participamos en la organización de CIARP e ICPRS.</p>
+          <a href={url('/quienes-somos')}>Conocer la asociación</a>
+        </div>
+        <div class="tarjeta-simple">
+          <h3>Apoyo a eventos</h3>
+          <p>Patrocinio, apoyo logístico e indexación de actas para congresos, simposios y talleres organizados en Chile.</p>
+          <a href={url('/eventos')}>Ver eventos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor llamado">
+      <div>
+        <h2>¿Investigas en reconocimiento de patrones o IA?</h2>
+        <p>Súmate a la asociación o propón una charla para el ciclo de webinars.</p>
+      </div>
+      <div class="acciones">
+        <a class="boton" href={url('/socios')}>Hazte socio</a>
+        <a class="boton boton--secundario" href={`mailto:${CORREO}?subject=Propuesta%20de%20charla%20ACHIRP`}>Propón una charla</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .heroe { background: var(--heroe-fondo); padding-block: clamp(3rem, 8vw, 6rem) 2.5rem; border-bottom: 1px solid var(--borde); overflow: hidden; }
+  .heroe-rejilla { display: grid; grid-template-columns: 1.15fr .85fr; gap: 2rem; align-items: center; }
+  @media (max-width: 860px) { .heroe-rejilla { grid-template-columns: 1fr; } :global(.heroe-patron) { max-height: 220px; } }
+  .acciones { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+  .cifras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 3rem 0 0; padding: 0; }
+  @media (max-width: 700px) { .cifras { grid-template-columns: repeat(2, 1fr); } }
+  .cifras div { display: flex; flex-direction: column-reverse; border-left: 3px solid var(--acento); padding-left: 1rem; }
+  .cifras dd { margin: 0; font-family: var(--fuente-titulos); font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 750; line-height: 1; color: var(--texto); }
+  .cifras dt { color: var(--texto-3); font-size: .9rem; margin-top: .35rem; }
+  .destacada { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: center; }
+  @media (max-width: 860px) { .destacada { grid-template-columns: 1fr; } }
+  .quien { font-weight: 650; margin: 0; font-size: 1.1rem; }
+  .donde { color: var(--texto-3); margin: 0; }
+  .cuando { margin-top: .6rem; color: var(--texto-2); }
+  .titular-seccion { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.5rem; }
+  .titular-seccion a { font-weight: 600; text-decoration: none; }
+  .temas { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 2rem 0 0; }
+  .temas span { color: var(--texto-3); margin-left: .2rem; }
+  .pilares { margin-top: 1.5rem; }
+  .pilares a { font-weight: 600; }
+  .llamado { display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; background: var(--primario); color: var(--primario-texto); padding: clamp(2rem, 5vw, 3rem); border-radius: calc(var(--radio) * 1.5); }
+  .llamado h2, .llamado p { color: inherit; }
+  .llamado p { margin: 0; opacity: .9; }
+  .llamado .acciones { margin: 0; }
+  .llamado .boton { background: var(--primario-texto); color: var(--primario); border-color: var(--primario-texto); }
+  .llamado .boton--secundario { background: transparent; color: var(--primario-texto); border-color: color-mix(in srgb, var(--primario-texto) 50%, transparent); }
+</style>

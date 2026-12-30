@@ -1,0 +1,94 @@
+---
+import Base from '../../layouts/Base.astro';
+import TarjetaCharla from '../../components/TarjetaCharla.astro';
+import { charlasOrdenadas, anio, cifras, CANAL_YOUTUBE } from '../../lib/sitio';
+import { TEMAS } from '../../content.config';
+
+const charlas = await charlasOrdenadas();
+const anios = [...new Set(charlas.map(anio))].sort().reverse();
+const porAnio = Object.fromEntries(anios.map((a) => [a, charlas.filter((c) => anio(c) === a).length]));
+const temasUsados = (Object.keys(TEMAS) as (keyof typeof TEMAS)[]).filter((t) => charlas.some((c) => c.temas.includes(t)));
+const n = cifras(charlas);
+---
+<Base titulo="Charlas" descripcion={`${n.charlas} charlas abiertas sobre reconocimiento de patrones e inteligencia artificial, desde ${n.desde}.`}>
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Webinars ACHIRP</span>
+      <h1>Charlas</h1>
+      <p class="entrada">{n.charlas} charlas abiertas desde {n.desde}, con más de {n.horas} horas de contenido. Todas gratuitas y grabadas en <a href={CANAL_YOUTUBE} rel="noopener">nuestra lista de YouTube</a>.</p>
+    </div>
+  </header>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <form class="filtros" role="search" aria-label="Filtrar charlas" onsubmit="return false">
+        <label>
+          <span>Buscar</span>
+          <input type="search" name="q" placeholder="Título, expositor o institución" autocomplete="off" />
+        </label>
+        <label>
+          <span>Año</span>
+          <select name="anio">
+            <option value="">Todos los años</option>
+            {anios.map((a) => <option value={a}>{a} ({porAnio[a]})</option>)}
+          </select>
+        </label>
+        <label>
+          <span>Tema</span>
+          <select name="tema">
+            <option value="">Todos los temas</option>
+            {temasUsados.map((t) => <option value={t}>{TEMAS[t]}</option>)}
+          </select>
+        </label>
+      </form>
+      <p class="resultado" aria-live="polite"><span id="conteo">{charlas.length}</span> charlas</p>
+      <div class="rejilla" id="lista">
+        {charlas.map((c) => <TarjetaCharla charla={c} titulo="h2" />)}
+      </div>
+      <p id="vacio" class="vacio" hidden>No hay charlas con esos filtros.</p>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('.filtros')!;
+  const tarjetas = [...document.querySelectorAll<HTMLElement>('#lista > .tarjeta')];
+  const conteo = document.getElementById('conteo')!;
+  const vacio = document.getElementById('vacio')!;
+  const normalizar = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const params = new URLSearchParams(location.search);
+  for (const k of ['q', 'anio', 'tema']) {
+    const v = params.get(k);
+    if (v) (form.elements.namedItem(k) as HTMLInputElement).value = v;
+  }
+  function filtrar() {
+    const q = normalizar((form.elements.namedItem('q') as HTMLInputElement).value.trim());
+    const anio = (form.elements.namedItem('anio') as HTMLSelectElement).value;
+    const tema = (form.elements.namedItem('tema') as HTMLSelectElement).value;
+    let visibles = 0;
+    for (const t of tarjetas) {
+      const ok = (!anio || t.dataset.anio === anio)
+        && (!tema || (t.dataset.temas ?? '').split(' ').includes(tema))
+        && (!q || normalizar(t.dataset.busqueda ?? '').includes(q));
+      t.hidden = !ok;
+      if (ok) visibles++;
+    }
+    conteo.textContent = String(visibles);
+    vacio.hidden = visibles > 0;
+    const p = new URLSearchParams();
+    if (q) p.set('q', q); if (anio) p.set('anio', anio); if (tema) p.set('tema', tema);
+    history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+  }
+  form.addEventListener('input', filtrar);
+  filtrar();
+</script>
+
+<style>
+  .filtros { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+  @media (max-width: 760px) { .filtros { grid-template-columns: 1fr; } }
+  label span { display: block; font-size: .82rem; font-weight: 600; color: var(--texto-3); margin-bottom: .3rem; }
+  input, select { width: 100%; font: inherit; padding: .7rem .9rem; border-radius: 10px; border: 1px solid var(--borde); background: var(--superficie); color: var(--texto); }
+  .resultado { color: var(--texto-3); font-size: .9rem; }
+  .vacio { text-align: center; color: var(--texto-3); padding: 3rem 0; }
+  [hidden] { display: none !important; }
+</style>

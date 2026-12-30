@@ -1,0 +1,46 @@
+---
+import { url, CANAL_YOUTUBE, CORREO } from '../lib/sitio';
+const anio = new Date().getFullYear();
+---
+<footer class="pie">
+  <div class="contenedor columnas">
+    <div>
+      <img class="logo" src={url('/img/logos/achirp.png')} alt="ACHIRP" width="186" height="36" loading="lazy" />
+      <p>Asociación Chilena de Reconocimiento de Patrones. Sociedad científica sin fines de lucro, miembro de la International Association for Pattern Recognition (IAPR).</p>
+    </div>
+    <div>
+      <h2>Explora</h2>
+      <ul>
+        <li><a href={url('/charlas')}>Charlas</a></li>
+        <li><a href={url('/eventos')}>Eventos</a></li>
+        <li><a href={url('/quienes-somos')}>Quiénes somos</a></li>
+        <li><a href={url('/socios')}>Hazte socio</a></li>
+        <li><a href={url('/en/')}>English</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contacto</h2>
+      <ul>
+        <li><a href={`mailto:${CORREO}`}>{CORREO}</a></li>
+        <li><a href={CANAL_YOUTUBE} rel="noopener">Charlas en YouTube</a></li>
+      </ul>
+      <a class="iapr" href="https://iapr.org" rel="noopener" aria-label="International Association for Pattern Recognition">
+        <img src={url('/img/logos/iapr.png')} alt="IAPR" width="96" height="40" loading="lazy" />
+      </a>
+    </div>
+  </div>
+  <div class="contenedor legal">© {anio} ACHIRP</div>
+</footer>
+<style>
+  .pie { border-top: 1px solid var(--borde); background: var(--fondo-suave); padding-top: 3rem; margin-top: 2rem; font-size: .95rem; color: var(--texto-2); }
+  .columnas { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2.5rem; }
+  @media (max-width: 760px) { .columnas { grid-template-columns: 1fr; } }
+  .logo { margin-bottom: 1rem; }
+  :global(:root[data-modo='oscuro']) .logo, :global(:root[data-propuesta='b']) .logo { filter: invert(1) hue-rotate(180deg) brightness(1.3); }
+  h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--texto-3); margin-bottom: .8rem; }
+  ul { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .45rem; }
+  a { color: var(--texto-2); text-decoration: none; }
+  a:hover { color: var(--acento); text-decoration: underline; }
+  .iapr { display: inline-block; background: #fff; padding: .35rem .6rem; border-radius: 8px; }
+  .legal { border-top: 1px solid var(--borde); margin-top: 2rem; padding-block: 1.2rem; font-size: .85rem; color: var(--texto-3); }
+</style>

@@ -1,0 +1,39 @@
+# Una vez por semana revisa la lista de YouTube y, si hay videos nuevos,
+# abre un pull request con las fichas para completar (expositor, temas, resumen).
+# Requiere el secreto YOUTUBE_API_KEY (YouTube Data API v3) en Settings → Secrets → Actions.
+name: Sincronizar charlas
+
+on:
+  schedule:
+    - cron: '0 13 * * 1'   # lunes 13:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Revisar la lista de YouTube
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          if [ -z "$YOUTUBE_API_KEY" ]; then echo "Falta el secreto YOUTUBE_API_KEY; no se sincroniza."; exit 0; fi
+          npm run sync:charlas
+      - run: npm run build
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: sync/charlas
+          commit-message: "Charlas: nuevos videos desde YouTube"
+          title: "Charlas nuevas desde YouTube (completar fichas)"
+          body: |
+            La sincronización semanal encontró cambios en la lista de YouTube.
+            Antes de unir: completar expositor, institución, fecha exacta, temas y resumen de cada charla nueva (campo `pendiente`).

@@ -1,0 +1,28 @@
+{
+  "name": "sitio-web-achirp",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sitio web de ACHIRP, Asociación Chilena de Reconocimiento de Patrones",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "sync:charlas": "node scripts/sync-charlas.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.2",
+    "@fontsource-variable/space-grotesk": "^6.0.2",
+    "astro": "^7.5.5",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^22.20.8",
+    "typescript": "^6.0.3"
+  }
+}

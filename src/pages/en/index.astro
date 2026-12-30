@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url, charlasOrdenadas, cifras, CORREO } from '../../lib/sitio';
+const n = cifras(await charlasOrdenadas());
+---
+<Base titulo="About ACHIRP" idioma="en" descripcion="ACHIRP is the Chilean Association for Pattern Recognition, a member society of the IAPR.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">English</span>
+      <h1>The Chilean Association for Pattern Recognition</h1>
+      <p class="entrada">ACHIRP is a non-profit scientific society and the Chilean member of the International Association for Pattern Recognition (IAPR).</p>
+    </div>
+  </header>
+  <section class="seccion">
+    <div class="contenedor prosa">
+      <p>Since {n.desde} we have hosted {n.charlas} open webinars (mostly in Spanish) with researchers from Chile, Latin America and Europe, over {n.horas} hours of recorded content. We take part in organising international conferences such as ICPRS and CIARP.</p>
+      <p><a class="boton" href={url('/charlas')}>Browse the talks</a></p>
+      <p>Contact: <a href={`mailto:${CORREO}`}>{CORREO}</a></p>
+    </div>
+  </section>
+</Base>

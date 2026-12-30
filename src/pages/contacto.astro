@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { CORREO, CANAL_YOUTUBE } from '../lib/sitio';
+---
+<Base titulo="Contacto" descripcion="Cómo contactar a ACHIRP.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Hablemos</span>
+      <h1>Contacto</h1>
+      <p class="entrada">Para asociarte, proponer una charla, patrocinar un evento o cualquier consulta.</p>
+    </div>
+  </header>
+  <section class="seccion">
+    <div class="contenedor rejilla">
+      <div class="tarjeta-simple"><h2>Correo</h2><p><a href={`mailto:${CORREO}`}>{CORREO}</a></p></div>
+      <div class="tarjeta-simple"><h2>Charlas en YouTube</h2><p><a href={CANAL_YOUTUBE} rel="noopener">Lista de reproducción de ACHIRP</a></p></div>
+      <div class="tarjeta-simple"><h2>Propón una charla</h2><p><a href={`mailto:${CORREO}?subject=Propuesta%20de%20charla%20ACHIRP`}>Envíanos título, resumen y una breve biografía.</a></p></div>
+    </div>
+  </section>
+</Base>
+<style> h2 { font-size: 1.1rem; } p { margin: 0; } </style>

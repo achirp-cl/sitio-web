@@ -1,0 +1,25 @@
+# Directiva de ACHIRP. Fuente: sitio anterior (2023). Período y composición actual por confirmar.
+- slug: cesar-astudillo
+  nombre: "César A. Astudillo"
+  cargo: "Presidente"
+  institucion: "Universidad de Talca"
+  foto: "/img/directiva/cesar-astudillo.jpg"
+  orden: 1
+- slug: ruber-hernandez
+  nombre: "Ruber Hernández"
+  cargo: "Secretario"
+  institucion: "Universidad Católica del Maule"
+  foto: "/img/directiva/ruber-hernandez.jpg"
+  orden: 2
+- slug: juan-bekios
+  nombre: "Juan Bekios"
+  cargo: "Tesorero"
+  institucion: "Universidad Católica del Norte"
+  foto: "/img/directiva/juan-bekios.jpg"
+  orden: 3
+- slug: sergio-velastin
+  nombre: "Sergio Velastin"
+  cargo: "Relaciones internacionales"
+  institucion: "Universidad Carlos III de Madrid y Queen Mary University of London"
+  foto: "/img/directiva/sergio-velastin.jpg"
+  orden: 4

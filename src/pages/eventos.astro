@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { fechaLarga, ahoraChile } from '../lib/sitio';
+const eventos = (await getCollection('eventos')).map((e) => e.data).filter((e) => e.publico).sort((a, b) => b.fecha.localeCompare(a.fecha));
+const hoy = ahoraChile().slice(0, 10);
+const proximos = eventos.filter((e) => e.fecha >= hoy).reverse();
+const pasados = eventos.filter((e) => e.fecha < hoy);
+const TIPO = { asamblea: 'Asamblea', congreso: 'Congreso', escuela: 'Escuela', otro: 'Evento' } as const;
+---
+<Base titulo="Eventos" descripcion="Congresos, asambleas y actividades de ACHIRP.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Agenda</span>
+      <h1>Eventos</h1>
+      <p class="entrada">Congresos internacionales, asambleas y actividades de la comunidad.</p>
+    </div>
+  </header>
+  <section class="seccion">
+    <div class="contenedor">
+      <h2>Próximos</h2>
+      {proximos.length ? (
+        <ul class="lista">{proximos.map((e) => <li class="tarjeta-simple"><p class="meta">{TIPO[e.tipo]} · {fechaLarga(e.fecha)} · {e.lugar}</p><h3>{e.enlace ? <a href={e.enlace} rel="noopener">{e.titulo}</a> : e.titulo}</h3><p>{e.descripcion}</p></li>)}</ul>
+      ) : <p class="vacio">Pronto anunciaremos nuevas actividades. Mientras tanto, revisa el ciclo de charlas.</p>}
+      <h2 class="pasados">Anteriores</h2>
+      <ul class="lista">{pasados.map((e) => <li class="tarjeta-simple"><p class="meta">{TIPO[e.tipo]} · {fechaLarga(e.fecha).replace(/^\d+ de /, '')} · {e.lugar}</p><h3>{e.titulo}</h3><p>{e.descripcion}</p></li>)}</ul>
+    </div>
+  </section>
+</Base>
+<style>
+  .lista { list-style: none; padding: 0; display: grid; gap: 1rem; margin: 1rem 0 0; }
+  .meta { font-size: .85rem; color: var(--acento); font-weight: 600; margin: 0 0 .3rem; }
+  .lista p:last-child { margin: 0; color: var(--texto-2); }
+  .pasados { margin-top: 3rem; }
+  .vacio { color: var(--texto-3); }
+</style>

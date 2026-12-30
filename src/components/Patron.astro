@@ -1,0 +1,33 @@
+---
+// Motivo gráfico: nubes de puntos agrupadas y unidas a su centroide,
+// como un agrupamiento (clustering). Determinista: siempre dibuja lo mismo.
+interface Props { semilla?: number; ancho?: number; alto?: number; clase?: string }
+const { semilla = 7, ancho = 640, alto = 420, clase = '' } = Astro.props;
+let s = semilla;
+const azar = () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
+const centros = Array.from({ length: 5 }, () => ({ x: 60 + azar() * (ancho - 120), y: 50 + azar() * (alto - 100) }));
+const puntos = centros.flatMap((c, k) =>
+  Array.from({ length: 14 }, () => {
+    const r = 18 + azar() * 70, a = azar() * Math.PI * 2;
+    return { x: c.x + Math.cos(a) * r, y: c.y + Math.sin(a) * r * 0.8, k };
+  }),
+);
+---
+<svg class={`patron ${clase}`} viewBox={`0 0 ${ancho} ${alto}`} aria-hidden="true" focusable="false">
+  <g class="patron-lineas">
+    {puntos.map((p) => <line x1={p.x} y1={p.y} x2={centros[p.k].x} y2={centros[p.k].y} />)}
+    {centros.slice(1).map((c, i) => <line class="enlace-centros" x1={centros[i].x} y1={centros[i].y} x2={c.x} y2={c.y} />)}
+  </g>
+  <g class="patron-puntos">
+    {puntos.map((p) => <circle cx={p.x} cy={p.y} r={p.k % 2 ? 3.2 : 4.2} class={`grupo-${p.k}`} />)}
+    {centros.map((c) => <circle class="centro" cx={c.x} cy={c.y} r="7" />)}
+  </g>
+</svg>
+<style>
+  .patron { width: 100%; height: auto; }
+  .patron-lineas line { stroke: var(--patron-linea); stroke-width: 1; opacity: .18; }
+  .patron-lineas .enlace-centros { stroke-dasharray: 4 6; opacity: .35; }
+  .patron-puntos circle { fill: var(--patron-punto); opacity: .55; }
+  .patron-puntos .grupo-1, .patron-puntos .grupo-3 { fill: var(--acento); opacity: .7; }
+  .patron-puntos .centro { fill: none; stroke: var(--acento); stroke-width: 2.5; opacity: 1; }
+</style>

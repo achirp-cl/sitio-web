@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import { CORREO } from '../lib/sitio';
+const beneficios = [
+  ['Descuentos', 'Precios rebajados en los eventos patrocinados por la IAPR y por ACHIRP.'],
+  ['Red de contactos', 'Una red científica y profesional para proyectos colaborativos en Chile y el extranjero.'],
+  ['Visibilidad', 'Más visibilidad para tu trabajo a nivel nacional e internacional, incluida la opción de presentar en el ciclo de charlas.'],
+  ['Apoyo a eventos', 'Soporte logístico para organizar simposios y talleres locales.'],
+  ['Indexación', 'Para eventos con artículos evaluados por pares, gestionamos la indexación en Inspec (y por esa vía, normalmente, en IEEE Xplore y Scopus).'],
+];
+---
+<Base titulo="Hazte socio" descripcion="Beneficios de ser parte de ACHIRP y cómo asociarse.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Membresía</span>
+      <h1>Hazte socio</h1>
+      <p class="entrada">Si investigas, enseñas o trabajas con reconocimiento de patrones, inteligencia artificial o ciencia de datos, ACHIRP es tu comunidad en Chile.</p>
+    </div>
+  </header>
+  <section class="seccion">
+    <div class="contenedor">
+      <h2>Beneficios</h2>
+      <ul class="rejilla beneficios">
+        {beneficios.map(([t, d]) => <li class="tarjeta-simple"><h3>{t}</h3><p>{d}</p></li>)}
+      </ul>
+    </div>
+  </section>
+  <section class="seccion seccion--suave">
+    <div class="contenedor prosa">
+      <h2>Cómo asociarse</h2>
+      <p>Escríbenos a <a href={`mailto:${CORREO}?subject=Quiero%20ser%20socio%20de%20ACHIRP`}>{CORREO}</a> con tu nombre, institución y área de trabajo. Te responderemos con los pasos y la cuota vigente.</p>
+      <a class="boton" href={`mailto:${CORREO}?subject=Quiero%20ser%20socio%20de%20ACHIRP`}>Quiero ser socio</a>
+    </div>
+  </section>
+</Base>
+<style>
+  ul { list-style: none; padding: 0; margin: 1.5rem 0 0; }
+  .beneficios p { margin: 0; color: var(--texto-2); }
+</style>

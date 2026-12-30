@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/sitio';
+---
+<Base titulo="Página no encontrada">
+  <section class="seccion">
+    <div class="contenedor prosa">
+      <span class="antetitulo">Error 404</span>
+      <h1>No encontramos esta página</h1>
+      <p>Puede que la dirección haya cambiado con el nuevo sitio.</p>
+      <p><a class="boton" href={url('/')}>Ir al inicio</a> <a class="boton boton--secundario" href={url('/charlas')}>Ver las charlas</a></p>
+    </div>
+  </section>
+</Base>

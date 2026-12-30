@@ -1,0 +1,63 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/sitio';
+const directiva = (await getCollection('directiva')).map((d) => d.data).sort((a, b) => a.orden - b.orden);
+const objetivos = [
+  ['Estudio y difusión', 'Promover el estudio y la difusión del reconocimiento de patrones en todos sus temas.'],
+  ['Intercambio', 'Contribuir al desarrollo de sus miembros mediante el intercambio de información y experiencias.'],
+  ['Redes de trabajo', 'Establecer relaciones científicas con organizaciones nacionales e internacionales.'],
+  ['Divulgación', 'Acercar al público los temas relacionados con el reconocimiento de patrones.'],
+  ['Investigación', 'Estimular la investigación y el desarrollo del reconocimiento de patrones en Chile y en el mundo.'],
+];
+---
+<Base titulo="Quiénes somos" descripcion="ACHIRP es la sociedad científica chilena de reconocimiento de patrones, miembro de la IAPR.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">La asociación</span>
+      <h1>Quiénes somos</h1>
+      <p class="entrada">La Asociación Chilena de Reconocimiento de Patrones (ACHIRP) es una sociedad científica sin fines de lucro, miembro de la International Association for Pattern Recognition (IAPR).</p>
+    </div>
+  </header>
+  <section class="seccion">
+    <div class="contenedor prosa">
+      <h2>Nuestra historia</h2>
+      <p>La IAPR ha patrocinado la International Conference on Pattern Recognition Systems (ICPRS), realizada en Madrid (España, 2017), Valparaíso (Chile, 2018), Tours (Francia, 2019), Curicó (Chile, 2021) y Saint-Étienne (Francia, 2022). Desde octubre de 2020, ACHIRP organiza un ciclo mensual de charlas abiertas con especialistas de Chile y del extranjero.</p>
+    </div>
+  </section>
+  <section class="seccion seccion--suave" id="objetivos">
+    <div class="contenedor">
+      <h2>Objetivos</h2>
+      <ol class="rejilla objetivos">
+        {objetivos.map(([t, d]) => <li class="tarjeta-simple"><h3>{t}</h3><p>{d}</p></li>)}
+      </ol>
+    </div>
+  </section>
+  <section class="seccion" id="directiva">
+    <div class="contenedor">
+      <h2>Directiva</h2>
+      <ul class="rejilla directiva">
+        {directiva.map((m) => (
+          <li class="tarjeta-simple persona">
+            {m.foto && <img src={url(m.foto)} alt={`Fotografía de ${m.nombre}`} width="120" height="120" loading="lazy" />}
+            <h3>{m.nombre}</h3>
+            <p class="cargo">{m.cargo}</p>
+            <p class="inst">{m.institucion}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>
+<style>
+  ol, ul { list-style: none; padding: 0; margin: 1.5rem 0 0; }
+  .objetivos { counter-reset: obj; }
+  .objetivos li { counter-increment: obj; }
+  .objetivos h3::before { content: counter(obj, decimal-leading-zero); display: block; color: var(--acento); font-size: .9rem; margin-bottom: .3rem; }
+  .objetivos p { margin: 0; color: var(--texto-2); }
+  .directiva { grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+  .persona { text-align: center; }
+  .persona img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 auto 1rem; }
+  .cargo { color: var(--acento); font-weight: 650; margin: 0; }
+  .inst { color: var(--texto-3); font-size: .9rem; margin: .2rem 0 0; }
+</style>
