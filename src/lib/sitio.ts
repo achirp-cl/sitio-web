@@ -75,4 +75,8 @@ export function cifras(charlas: Charla[]) {
 
 export const CANAL_YOUTUBE = 'https://www.youtube.com/playlist?list=PLgs8BDzNbv636IXTzlDFnt72bMyl0SV--';
 export const CORREO = 'info@achirp.org';
+
+/** Compilación para revisar el diseño como página privada de Claude: sin
+ * imágenes remotas ni reproductor incrustado (no se permiten ahí). */
+export const ARTEFACTO = import.meta.env.PUBLIC_ARTEFACTO === 'true';
 export const LINKEDIN = 'https://www.linkedin.com/company/84805917/';

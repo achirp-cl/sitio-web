@@ -118,3 +118,8 @@ p { margin: 0 0 1em; }
 .cabecera-pagina { background: var(--heroe-fondo); padding-block: clamp(2.5rem, 6vw, 4.5rem) 2rem; border-bottom: 1px solid var(--borde); }
 .prosa { max-width: 70ch; }
 .prosa p, .prosa li { color: var(--texto-2); }
+
+/* Selector de propuesta visual (solo en la página privada de revisión) */
+.selector-propuesta { position: fixed; left: 1rem; bottom: 1rem; z-index: 100; display: flex; align-items: center; gap: .35rem; padding: .35rem .45rem .35rem .8rem; border-radius: 999px; background: var(--superficie); border: 1px solid var(--borde); box-shadow: 0 6px 24px rgb(0 0 0 / 18%); font-size: .85rem; font-weight: 600; color: var(--texto-2); }
+.selector-propuesta button { min-width: 44px; min-height: 44px; border-radius: 999px; border: 1px solid var(--borde); background: transparent; color: var(--texto); font: inherit; font-weight: 700; cursor: pointer; }
+.selector-propuesta button[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: #fff; }

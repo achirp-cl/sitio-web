@@ -10,6 +10,9 @@ export default defineConfig({
   site: process.env.SITE_URL ?? 'https://achirp.org',
   base,
   trailingSlash: 'ignore',
+  // ASSETS_DIR: carpeta de recursos compilados. En una publicación con Jekyll
+  // (GitHub Pages desde una rama) hay que evitar el guion bajo de "_astro".
+  build: { assets: process.env.ASSETS_DIR ?? '_astro' },
   // Rutas del sitio anterior (React, /ACHIRP/...) → rutas nuevas (spec R-G6)
   redirects: {
     '/ACHIRP': '/',

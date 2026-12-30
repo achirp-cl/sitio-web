@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import Encabezado from '../components/Encabezado.astro';
 import Pie from '../components/Pie.astro';
-import { url } from '../lib/sitio';
+import { url, ARTEFACTO } from '../lib/sitio';
 
 interface Props { titulo?: string; descripcion?: string; imagen?: string; idioma?: string }
 const {
@@ -39,9 +39,10 @@ const vistaPrevia = import.meta.env.PUBLIC_VISTA_PREVIA === 'true';
       // Propuesta visual: ?propuesta=b (solo para revisar el diseño); modo claro/oscuro recordado.
       (() => {
         const r = document.documentElement;
-        const p = new URLSearchParams(location.search).get('propuesta') || sessionStorage.getItem('propuesta');
-        if (p === 'a' || p === 'b') { r.dataset.propuesta = p; sessionStorage.setItem('propuesta', p); }
-        const m = localStorage.getItem('modo') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro');
+        const leer = (s, k) => { try { return s.getItem(k); } catch { return null; } };
+        const p = new URLSearchParams(location.search).get('propuesta') || leer(sessionStorage, 'propuesta');
+        if (p === 'a' || p === 'b') { r.dataset.propuesta = p; try { sessionStorage.setItem('propuesta', p); } catch {} }
+        const m = leer(localStorage, 'modo') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro');
         r.dataset.modo = m;
       })();
     </script>
@@ -53,5 +54,25 @@ const vistaPrevia = import.meta.env.PUBLIC_VISTA_PREVIA === 'true';
       <slot />
     </main>
     <Pie />
+    {ARTEFACTO && (
+      <div class="selector-propuesta" role="group" aria-label="Propuesta visual">
+        <span>Propuesta</span>
+        <button type="button" data-p="a">A</button>
+        <button type="button" data-p="b">B</button>
+      </div>
+      <script is:inline>
+        (() => {
+          const r = document.documentElement;
+          const marcar = () => document.querySelectorAll('.selector-propuesta button').forEach((b) =>
+            b.setAttribute('aria-pressed', String((r.dataset.propuesta || 'a') === b.dataset.p)));
+          document.querySelectorAll('.selector-propuesta button').forEach((b) => b.addEventListener('click', () => {
+            r.dataset.propuesta = b.dataset.p;
+            try { sessionStorage.setItem('propuesta', b.dataset.p); } catch {}
+            marcar();
+          }));
+          marcar();
+        })();
+      </script>
+    )}
   </body>
 </html>

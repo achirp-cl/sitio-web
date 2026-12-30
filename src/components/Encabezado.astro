@@ -45,7 +45,7 @@ const enlaces = [
     const raiz = document.documentElement;
     const nuevo = raiz.dataset.modo === 'oscuro' ? 'claro' : 'oscuro';
     raiz.dataset.modo = nuevo;
-    localStorage.setItem('modo', nuevo);
+    try { localStorage.setItem('modo', nuevo); } catch {}
   });
 </script>
 <style>

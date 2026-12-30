@@ -1,5 +1,5 @@
 ---
-import { type Charla, url, fechaCorta, expositoresTexto, institucionesTexto, miniatura, anio } from '../lib/sitio';
+import { type Charla, url, fechaCorta, expositoresTexto, institucionesTexto, miniatura, anio, ARTEFACTO } from '../lib/sitio';
 import { TEMAS } from '../content.config';
 interface Props { charla: Charla; titulo?: 'h2' | 'h3' }
 const { charla: c, titulo: H = 'h3' } = Astro.props;
@@ -9,12 +9,12 @@ const busqueda = [c.titulo, ...c.expositores.map((e) => `${e.nombre} ${e.institu
 <article class="tarjeta" data-anio={anio(c)} data-temas={c.temas.join(' ')} data-busqueda={busqueda}>
   <a class="enlace-tarjeta" href={url(`/charlas/${c.slug}`)}>
     <div class="imagen">
-      {c.youtube_id ? (
+      {c.youtube_id && !ARTEFACTO ? (
         <img src={miniatura(c.youtube_id, 'mq')} alt="" width="320" height="180" loading="lazy" decoding="async" />
       ) : foto ? (
         <img class="foto" src={url(foto)} alt="" width="180" height="180" loading="lazy" />
       ) : (
-        <div class="sin-imagen" aria-hidden="true">ACHIRP</div>
+        <div class="sin-imagen" aria-hidden="true"><span>{anio(c)}</span></div>
       )}
       {c.duracion && <span class="duracion">{c.duracion}</span>}
       {c.estado === 'programada' && <span class="estado">Próxima</span>}
@@ -35,7 +35,7 @@ const busqueda = [c.titulo, ...c.expositores.map((e) => `${e.nombre} ${e.institu
   .imagen { position: relative; aspect-ratio: 16 / 9; background: var(--fondo-suave); overflow: hidden; }
   .imagen img { width: 100%; height: 100%; object-fit: cover; }
   .imagen .foto { object-fit: contain; padding: 1rem; }
-  .sin-imagen { display: grid; place-items: center; height: 100%; font-family: var(--fuente-titulos); font-weight: 700; color: var(--texto-3); letter-spacing: .1em; }
+  .sin-imagen { display: grid; place-items: center; height: 100%; font-family: var(--fuente-titulos); font-weight: 700; font-size: 1.6rem; color: #fff; letter-spacing: .08em; background: linear-gradient(135deg, var(--primario, #29245c), var(--acento, #942682)); }
   .duracion { position: absolute; right: .5rem; bottom: .5rem; background: rgb(0 0 0 / 78%); color: #fff; font-size: .75rem; font-weight: 600; padding: .1rem .45rem; border-radius: 4px; }
   .estado { position: absolute; left: .5rem; top: .5rem; background: var(--acento); color: #fff; font-size: .75rem; font-weight: 700; padding: .15rem .55rem; border-radius: 999px; }
   .estado--gris { background: #555; }
