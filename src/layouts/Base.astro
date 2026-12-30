@@ -17,7 +17,7 @@ const imagenAbs = new URL(imagen, Astro.site);
 const vistaPrevia = import.meta.env.PUBLIC_VISTA_PREVIA === 'true';
 ---
 <!doctype html>
-<html lang={idioma}>
+<html lang={idioma} data-revision={ARTEFACTO ? "" : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -42,37 +42,52 @@ const vistaPrevia = import.meta.env.PUBLIC_VISTA_PREVIA === 'true';
         const leer = (s, k) => { try { return s.getItem(k); } catch { return null; } };
         const p = new URLSearchParams(location.search).get('propuesta') || leer(sessionStorage, 'propuesta');
         if (p === 'a' || p === 'b') { r.dataset.propuesta = p; try { sessionStorage.setItem('propuesta', p); } catch {} }
-        const m = leer(localStorage, 'modo') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro');
+        const m = leer(localStorage, 'modo') || (!r.hasAttribute('data-revision') && matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro');
         r.dataset.modo = m;
       })();
     </script>
   </head>
   <body>
     <a class="saltar" href="#contenido">Saltar al contenido</a>
+    {ARTEFACTO && (
+      <div class="barra-revision">
+        <span class="barra-titulo">Vista previa privada</span>
+        <div class="grupo" role="group" aria-label="Propuesta visual">
+          <span>Propuesta</span>
+          <button type="button" data-propuesta="a">A · clara</button>
+          <button type="button" data-propuesta="b">B · oscura</button>
+        </div>
+        <div class="grupo" role="group" aria-label="Modo">
+          <span>Modo</span>
+          <button type="button" data-modo="claro">Claro</button>
+          <button type="button" data-modo="oscuro">Oscuro</button>
+        </div>
+      </div>
+      <script is:inline>
+        (() => {
+          const r = document.documentElement;
+          const guardar = (s, k, v) => { try { s.setItem(k, v); } catch {} };
+          const marcar = () => {
+            document.querySelectorAll('.barra-revision [data-propuesta]').forEach((b) =>
+              b.setAttribute('aria-pressed', String((r.dataset.propuesta || 'a') === b.dataset.propuesta)));
+            document.querySelectorAll('.barra-revision [data-modo]').forEach((b) =>
+              b.setAttribute('aria-pressed', String(r.dataset.modo === b.dataset.modo)));
+          };
+          document.querySelectorAll('.barra-revision [data-propuesta]').forEach((b) => b.addEventListener('click', () => {
+            r.dataset.propuesta = b.dataset.propuesta; guardar(sessionStorage, 'propuesta', b.dataset.propuesta); marcar();
+          }));
+          document.querySelectorAll('.barra-revision [data-modo]').forEach((b) => b.addEventListener('click', () => {
+            r.dataset.modo = b.dataset.modo; guardar(localStorage, 'modo', b.dataset.modo); marcar();
+          }));
+          document.querySelector('.modo')?.addEventListener('click', () => setTimeout(marcar));
+          marcar();
+        })();
+      </script>
+    )}
     <Encabezado />
     <main id="contenido">
       <slot />
     </main>
     <Pie />
-    {ARTEFACTO && (
-      <div class="selector-propuesta" role="group" aria-label="Propuesta visual">
-        <span>Propuesta</span>
-        <button type="button" data-p="a">A</button>
-        <button type="button" data-p="b">B</button>
-      </div>
-      <script is:inline>
-        (() => {
-          const r = document.documentElement;
-          const marcar = () => document.querySelectorAll('.selector-propuesta button').forEach((b) =>
-            b.setAttribute('aria-pressed', String((r.dataset.propuesta || 'a') === b.dataset.p)));
-          document.querySelectorAll('.selector-propuesta button').forEach((b) => b.addEventListener('click', () => {
-            r.dataset.propuesta = b.dataset.p;
-            try { sessionStorage.setItem('propuesta', b.dataset.p); } catch {}
-            marcar();
-          }));
-          marcar();
-        })();
-      </script>
-    )}
   </body>
 </html>

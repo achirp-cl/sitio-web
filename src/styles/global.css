@@ -119,7 +119,10 @@ p { margin: 0 0 1em; }
 .prosa { max-width: 70ch; }
 .prosa p, .prosa li { color: var(--texto-2); }
 
-/* Selector de propuesta visual (solo en la página privada de revisión) */
-.selector-propuesta { position: fixed; left: 1rem; bottom: 1rem; z-index: 100; display: flex; align-items: center; gap: .35rem; padding: .35rem .45rem .35rem .8rem; border-radius: 999px; background: var(--superficie); border: 1px solid var(--borde); box-shadow: 0 6px 24px rgb(0 0 0 / 18%); font-size: .85rem; font-weight: 600; color: var(--texto-2); }
-.selector-propuesta button { min-width: 44px; min-height: 44px; border-radius: 999px; border: 1px solid var(--borde); background: transparent; color: var(--texto); font: inherit; font-weight: 700; cursor: pointer; }
-.selector-propuesta button[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: #fff; }
+/* Barra de revisión (solo en la página privada de revisión) */
+.barra-revision { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem 1.25rem; padding: .55rem 1rem; background: #1b1838; color: #fff; font-size: .9rem; font-weight: 600; }
+.barra-revision .barra-titulo { opacity: .8; }
+.barra-revision .grupo { display: flex; align-items: center; gap: .35rem; }
+.barra-revision .grupo span { opacity: .8; margin-right: .2rem; }
+.barra-revision button { min-height: 40px; padding: 0 .9rem; border-radius: 999px; border: 1px solid rgb(255 255 255 / 40%); background: transparent; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.barra-revision button[aria-pressed="true"] { background: #e8458f; border-color: #e8458f; }
