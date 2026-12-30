@@ -1,9 +1,44 @@
-# Eventos. Solo se muestran los que tienen publico: true (decisión de la directiva).
-- slug: asamblea-2027
-  titulo: "Asamblea ACHIRP 2027"
+# Eventos que ACHIRP organiza, coorganiza o apoya (además de ICPRS, que tiene su propia página).
+# Solo se muestran los que tienen publico: true (decisión de la directiva).
+- slug: "seminario-asamblea-2027"
+  titulo: "Seminario y Asamblea ACHIRP 2027"
   fecha: "2027-01-14"
-  lugar: "Por confirmar"
+  lugar: "Universidad Católica del Maule, Talca"
   tipo: asamblea
-  descripcion: "Asamblea anual de socias y socios."
+  rol: organiza
+  descripcion: "Seminario y asamblea anual de socias y socios, en formato híbrido."
+  fuente: "Correo de convocatoria a socios, 30-dic-2026"
   enlace: null
   publico: false
+- slug: "panel-ia-utalca-2025"
+  titulo: "Panel: Impacto de la IA en el quehacer institucional"
+  fecha: "2025-12-18"
+  lugar: "Auditorio I+D, Facultad de Ingeniería, Universidad de Talca"
+  tipo: otro
+  rol: apoya
+  descripcion: "Panel de discusión moderado sobre la integración de la inteligencia artificial en las instituciones educacionales de la región. Organizado por el Laboratorio de Inteligencia Artificial Aplicada de la Facultad de Ingeniería de la Universidad de Talca."
+  fuente: "Canva: diseño Workshop de inteligencia Artificial Aplicada, página 1"
+  enlace: null
+  publico: true
+- slug: "lacsc-2025"
+  titulo: "IX Latin American Conference on Statistical Computing (LACSC 2025)"
+  fecha: "2025-11-05"
+  fecha_fin: "2025-11-07"
+  lugar: "Valparaíso, Chile"
+  tipo: congreso
+  rol: patrocina
+  descripcion: "Principal actividad académica de la IASC en Latinoamérica, con el tema «Las fronteras de la computación estadística y la ciencia de datos en la era de la inteligencia artificial». Organizada por la Universidad de Valparaíso y el centro MEDING; ACHIRP fue una de las organizaciones que la respaldaron."
+  fuente: "Call for papers de LACSC 2025 (PDF de iasc-isi.org)"
+  enlace: "https://www-static.iasc-isi.org/wordpress/wp-content/uploads/2025/05/CALL_FOR_PAPER_IX_Latin_American_Conference_on_Statistical_Computing_LACSC_2025_updated.pdf"
+  texto_enlace: "Ver el llamado a trabajos (PDF)"
+  publico: true
+- slug: "workshop-ia-aplicada-utalca-2024"
+  titulo: "Workshop de Inteligencia Artificial Aplicada"
+  fecha: "2024-11-12"
+  lugar: "Facultad de Ingeniería, Universidad de Talca"
+  tipo: escuela
+  rol: apoya
+  descripcion: "Workshop organizado por los laboratorios de Inteligencia Artificial Aplicada y de Hidroinformática de la Facultad de Ingeniería de la Universidad de Talca."
+  fuente: "Canva: diseño Workshop de inteligencia Artificial Aplicada, página 2"
+  enlace: null
+  publico: true

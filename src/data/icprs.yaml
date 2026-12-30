@@ -1,5 +1,6 @@
 # Ediciones de ICPRS (y su antecesora CCPR), tomadas de https://icprs.org
-# (sección "Previous"), revisado el 30-dic-2026. Enlaces tal como los da ese sitio.
+# (sección "Previous"), revisado el 30-dic-2026. Enlaces tal como los da ese sitio;
+# César verificó a mano que los de ICPRS-19 y anteriores están rotos, así que van sin enlace.
 - slug: "icprs-27"
   nombre: "ICPRS-27"
   edicion: "16th IEEE International Conference on Pattern Recognition Systems"
@@ -50,32 +51,32 @@
   fin: "2019-07-10"
   ciudad: "Tours"
   pais: "Francia"
-  enlace: "http://velastin.dynu.com/icprs19"
+  enlace: null
 - slug: "icprs-18"
   nombre: "ICPRS-18"
   inicio: "2018-05-22"
   fin: "2018-05-24"
   ciudad: "Valparaíso"
   pais: "Chile"
-  enlace: "http://velastin.dynu.com/icprs18"
+  enlace: null
 - slug: "icprs-17"
   nombre: "ICPRS-17"
   inicio: "2017-07-11"
   fin: "2017-07-13"
   ciudad: "Madrid"
   pais: "España"
-  enlace: "http://velastin.dynu.com/icprs17"
+  enlace: null
 - slug: "icprs-16"
   nombre: "ICPRS-16"
   inicio: "2016-04-20"
   fin: "2016-04-22"
   ciudad: "Talca"
   pais: "Chile"
-  enlace: "http://velastin.dynu.com/icprs16/"
+  enlace: null
 - slug: "ccpr-14"
   nombre: "CCPR-14"
   inicio: "2014-11-10"
   fin: "2014-11-14"
   ciudad: "Talca"
   pais: "Chile"
-  enlace: "http://www.jcc2014.ucm.cl/en/ccpr2014/"
+  enlace: null

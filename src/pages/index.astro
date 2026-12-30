@@ -51,7 +51,7 @@ const conteoTemas = Object.entries(
           <p>{rangoFechas(icprs.inicio, icprs.fin)}{icprs.sede && <> · {icprs.sede}</>}</p>
         </div>
         <div class="acciones">
-          <a class="boton" href={icprs.enlace} rel="noopener">Sitio de la conferencia</a>
+          <a class="boton" href={icprs.enlace ?? url('/icprs')} rel="noopener">Sitio de la conferencia</a>
           <a class="boton boton--secundario" href={url('/icprs')}>Ediciones anteriores</a>
         </div>
       </div>

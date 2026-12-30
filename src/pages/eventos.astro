@@ -1,19 +1,20 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { fechaLarga, ahoraChile, url } from '../lib/sitio';
+import { fechaLarga, ahoraChile, url, rangoFechas } from '../lib/sitio';
 const eventos = (await getCollection('eventos')).map((e) => e.data).filter((e) => e.publico).sort((a, b) => b.fecha.localeCompare(a.fecha));
 const hoy = ahoraChile().slice(0, 10);
-const proximos = eventos.filter((e) => e.fecha >= hoy).reverse();
-const pasados = eventos.filter((e) => e.fecha < hoy);
-const TIPO = { asamblea: 'Asamblea', congreso: 'Congreso', escuela: 'Escuela', otro: 'Evento' } as const;
+const proximos = eventos.filter((e) => (e.fecha_fin ?? e.fecha) >= hoy).reverse();
+const pasados = eventos.filter((e) => (e.fecha_fin ?? e.fecha) < hoy);
+const ROL = { organiza: 'Organiza ACHIRP', coorganiza: 'Coorganiza ACHIRP', patrocina: 'Con el respaldo de ACHIRP', apoya: 'Con el apoyo de ACHIRP' } as const;
+const cuando = (e: (typeof eventos)[number]) => (e.fecha_fin ? rangoFechas(e.fecha, e.fecha_fin) : fechaLarga(e.fecha));
 ---
-<Base titulo="Eventos" descripcion="Congresos, asambleas y actividades de ACHIRP.">
+<Base titulo="Eventos" descripcion="Congresos, workshops y actividades que ACHIRP organiza o apoya.">
   <header class="cabecera-pagina">
     <div class="contenedor">
       <span class="antetitulo">Agenda</span>
       <h1>Eventos</h1>
-      <p class="entrada">Congresos internacionales, asambleas y actividades de la comunidad.</p>
+      <p class="entrada">Congresos, workshops y actividades que organizamos o apoyamos junto a universidades y sociedades científicas.</p>
     </div>
   </header>
   <section class="seccion">
@@ -25,17 +26,34 @@ const TIPO = { asamblea: 'Asamblea', congreso: 'Congreso', escuela: 'Escuela', o
       </a>
       <h2>Próximos</h2>
       {proximos.length ? (
-        <ul class="lista">{proximos.map((e) => <li class="tarjeta-simple"><p class="meta">{TIPO[e.tipo]} · {fechaLarga(e.fecha)} · {e.lugar}</p><h3>{e.enlace ? <a href={e.enlace} rel="noopener">{e.titulo}</a> : e.titulo}</h3><p>{e.descripcion}</p></li>)}</ul>
+        <ul class="lista">{proximos.map((e) => (
+          <li class="tarjeta-simple">
+            <p class="meta">{ROL[e.rol]} · {cuando(e)} · {e.lugar}</p>
+            <h3>{e.titulo}</h3>
+            <p>{e.descripcion}</p>
+            {e.enlace && <a href={e.enlace} rel="noopener">{e.texto_enlace ?? 'Más información'}</a>}
+          </li>
+        ))}</ul>
       ) : <p class="vacio">Pronto anunciaremos nuevas actividades. Mientras tanto, revisa el ciclo de charlas.</p>}
-      {pasados.length > 0 && <h2 class="pasados">Anteriores</h2>}
-      {pasados.length > 0 && <ul class="lista">{pasados.map((e) => <li class="tarjeta-simple"><p class="meta">{TIPO[e.tipo]} · {fechaLarga(e.fecha).replace(/^\d+ de /, '')} · {e.lugar}</p><h3>{e.titulo}</h3><p>{e.descripcion}</p></li>)}</ul>}
+      {pasados.length > 0 && <h2 class="pasados">Eventos que hemos organizado o apoyado</h2>}
+      {pasados.length > 0 && (
+        <ul class="lista">{pasados.map((e) => (
+          <li class="tarjeta-simple">
+            <p class="meta">{ROL[e.rol]} · {cuando(e)} · {e.lugar}</p>
+            <h3>{e.titulo}</h3>
+            <p>{e.descripcion}</p>
+            {e.enlace && <a href={e.enlace} rel="noopener">{e.texto_enlace ?? 'Más información'}</a>}
+          </li>
+        ))}</ul>
+      )}
     </div>
   </section>
 </Base>
 <style>
   .lista { list-style: none; padding: 0; display: grid; gap: 1rem; margin: 1rem 0 0; }
   .meta { font-size: .85rem; color: var(--acento); font-weight: 600; margin: 0 0 .3rem; }
-  .lista p:last-child { margin: 0; color: var(--texto-2); }
+  .lista p { color: var(--texto-2); }
+  .lista a { font-weight: 600; }
   .pasados { margin-top: 3rem; }
   .vacio { color: var(--texto-3); }
   .icprs { display: block; margin-bottom: 3rem; color: inherit; text-decoration: none; border-left: 4px solid var(--acento); }

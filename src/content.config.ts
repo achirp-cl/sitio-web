@@ -75,9 +75,13 @@ const eventos = defineCollection({
     titulo: z.string(),
     fecha: fecha,
     lugar: z.string(),
+    fecha_fin: fecha.optional(),
     tipo: z.enum(['asamblea', 'congreso', 'escuela', 'otro']),
+    rol: z.enum(['organiza', 'coorganiza', 'patrocina', 'apoya']),
     descripcion: z.string(),
+    fuente: z.string().optional(),
     enlace: z.url().nullable(),
+    texto_enlace: z.string().optional(),
     publico: z.boolean(),
   }),
 });
@@ -92,7 +96,7 @@ const icprs = defineCollection({
     ciudad: z.string(),
     pais: z.string(),
     sede: z.string().optional(),
-    enlace: z.url(),
+    enlace: z.url().nullable(),
   }),
 });
 
